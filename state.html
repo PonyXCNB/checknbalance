@@ -289,7 +289,7 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-crest"><strong id="footer-crest">Elections Hub</strong> · A civic side-project, not affiliated with any government agency.</div>
-    <div class="footer-meta">Last updated: <span id="last-updated">November 23, 2026</span></div>
+    <div class="footer-meta">Last updated: <span id="last-updated">December 3, 2026</span></div>
   </div>
 </footer>
 
@@ -339,7 +339,7 @@ const CAP = {
 const params = new URLSearchParams(window.location.search);
 const abbr = (params.get("state") || "").toUpperCase();
 if (!STATES[abbr]) { window.location.replace("index.html#map"); throw new Error("redirecting home: unknown state " + JSON.stringify(abbr)); }
-const SITE_META = { lastUpdated: "November 23, 2026" };
+const SITE_META = { lastUpdated: "December 3, 2026" };
 
 const STATE = STATES[abbr];
 const FIPS = STATE.f;
@@ -460,7 +460,7 @@ const STATE_RACES = {
     {
       key: "delegate", date: "Nov 3, 2026", type: "past", scope: "Federal · At-Large",
       office: "Delegate to the U.S. House — District of Columbia (OPEN SEAT)",
-      note: "✅ RESULT (UNOFFICIAL): Robert White (D) won, 201,900 votes (87.1%) to 14,680 for Denise Rosado (R) and 13,608 for Kymone Freeman (Statehood Green), with 1,533 write-ins (DCBOE pre-certified results report, Nov 20, 2026). He is DC's first new delegate in 35 years; he resigned his at-large Council seat on Nov 2 over an eligibility question (51st, Nov 5, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Eleanor Holmes Norton (D), delegate since 1991, ended her reelection campaign on Jan 26, 2026 after months of questions about her health [Verify — reported by NPR and the Washington Blade; read only in search summaries]. At-large Councilmember Robert White won the June 16 Democratic primary with 63.6% in a five-way field. In a city that gave Kamala Harris about 90% in 2024, the Democratic nominee is the overwhelming favorite.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Robert White (D) won, 201,900 votes (87.1%) to 14,680 for Denise Rosado (R) and 13,608 for Kymone Freeman (Statehood Green), with 1,533 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). He is DC's first new delegate in 35 years; he resigned his at-large Council seat on Nov 2 over an eligibility question (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Eleanor Holmes Norton (D), delegate since 1991, ended her reelection campaign on Jan 26, 2026 after months of questions about her health [Verify — reported by NPR and the Washington Blade; read only in search summaries]. At-large Councilmember Robert White won the June 16 Democratic primary with 63.6% in a five-way field. In a city that gave Kamala Harris about 90% in 2024, the Democratic nominee is the overwhelming favorite.",
       candidates: [
         { name: "Robert White", party: "D", winner: true,
           positions: [
@@ -470,7 +470,7 @@ const STATE_RACES = {
           ],
           differentiators: [
             "At-large councilmember since 2017; attorney and former congressional aide (politics1.com)",
-            "Won the primary 63.6% to 20.9% over Ward 2 Councilmember Brooke Pinto (DCBOE-derived totals [Verify certified canvass])",
+            "Won the primary 63.6% to 20.9% over Ward 2 Councilmember Brooke Pinto (DCBOE certified results report, July 17, 2026)",
             "Backed by Sen. Elizabeth Warren, Reps. Clyburn, Frost and Jayapal, the Congressional Black Caucus, the Progressive Caucus and AFGE [Verify at campaign site]"
           ],
           supporters: [
@@ -490,7 +490,7 @@ const STATE_RACES = {
           differentiators: [
             "Attorney; former FCC lawyer, former Arizona assistant attorney general and administrative law judge (Washingtonian, Aug 17, 2026)",
             "A former Democrat (Washingtonian, Aug 17, 2026)",
-            "Unopposed in the June 16 Republican primary [Verify vote total]"
+            "Unopposed in the June 16 Republican primary: 2,501 votes to 325 write-ins (DCBOE certified results report, July 17, 2026)"
           ],
           supporters: ["'We need diverse choices' — a check on one-party rule (Washingtonian, Aug 17, 2026)"],
           opponents: ["A longshot in a roughly 90% Democratic city; her tax-exemption plan drops the statehood goal most DC voters support (Washingtonian, Aug 17, 2026)"] },
@@ -503,7 +503,7 @@ const STATE_RACES = {
     {
       key: "mayor", date: "Nov 3, 2026", type: "past", scope: "Local · District",
       office: "Mayor of the District of Columbia (OPEN SEAT)",
-      note: "✅ RESULT (UNOFFICIAL): Janeese Lewis George (D) won with a majority of first choices, 193,348 votes (84.3%), to 23,103 (10.1%) for Rhonda Hamilton (I) and 8,037 (3.5%) for Robert L. Gross (Statehood Green), so no ranked-choice rounds were needed (DCBOE pre-certified results report, Nov 20, 2026; FairVote, Nov 17, 2026). She is DC's first democratic-socialist mayor-elect (51st, Nov 5, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Muriel Bowser (D) announced on Nov 25, 2025 that she would not seek a fourth term. Ward 4 Councilmember Janeese Lewis George, a democratic socialist, won the June 16 Democratic primary outright with 54.1% to former Councilmember Kenyan McDuffie's 35.1% — no ranked-choice rounds were needed in DC's first ranked-choice mayoral primary. President Trump said he 'won't put up with it' and floated a federal takeover if she won; she called that 'an attack on democracy itself' (NBC News, June 18, 2026). The Democratic nominee has won every mayoral election since home rule began in 1974. ⚠ No Republican qualified; the November field matched DCBOE's July 15 roster (confirmed by the results report).",
+      note: "✅ RESULT (CERTIFIED DEC 2): Janeese Lewis George (D) won with a majority of first choices, 193,348 votes (84.3%), to 23,103 (10.1%) for Rhonda Hamilton (I) and 8,037 (3.5%) for Robert L. Gross (Statehood Green), so no ranked-choice rounds were needed (DCBOE certified results report, Dec 2, 2026, totals unchanged from the Nov 20 pre-certified report; FairVote, Nov 17, 2026). She is DC's first democratic-socialist mayor-elect (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Muriel Bowser (D) announced on Nov 25, 2025 that she would not seek a fourth term. Ward 4 Councilmember Janeese Lewis George, a democratic socialist, won the June 16 Democratic primary outright with 54.1% to former Councilmember Kenyan McDuffie's 35.1% — no ranked-choice rounds were needed in DC's first ranked-choice mayoral primary. President Trump said he 'won't put up with it' and floated a federal takeover if she won; she called that 'an attack on democracy itself' (NBC News, June 18, 2026). The Democratic nominee has won every mayoral election since home rule began in 1974. ⚠ No Republican qualified; the November field matched DCBOE's July 15 roster (confirmed by the results report).",
       candidates: [
         { name: "Janeese Lewis George", party: "D", winner: true,
           positions: [
@@ -513,7 +513,7 @@ const STATE_RACES = {
           ],
           differentiators: [
             "Ward 4 councilmember since 2021; attorney; identifies as a democratic socialist (NBC News, June 18, 2026; politics1.com)",
-            "Won the primary 54.1% to 35.1% (76,276 to 49,414), a majority in round one (DCBOE-derived totals [Verify certified canvass])",
+            "Won the primary 54.1% to 35.1% (76,276 to 49,414), a majority in round one (DCBOE certified results report, July 17, 2026)",
             "Endorsed by Rep. Ilhan Omar, AFL-CIO and SEIU locals, the Sierra Club, Our Revolution DC and former AG Karl Racine; Bowser stayed publicly neutral [Verify]"
           ],
           supporters: [
@@ -530,14 +530,14 @@ const STATE_RACES = {
           supporters: [], opponents: [] },
         { name: "Robert L. Gross", party: "G", winner: false,
           positions: ["[Verify] platform not yet read"],
-          differentiators: ["IT specialist and Air Force veteran; won the Statehood Green primary with 420 votes over write-ins (politics1.com [Verify certified])"],
+          differentiators: ["IT specialist and Air Force veteran; won the Statehood Green primary with 420 votes over write-ins (politics1.com; DCBOE certified results report, July 17, 2026: 420 votes to 359 write-ins)"],
           supporters: [], opponents: [] }
       ]
     },
     {
       key: "attorney-general", date: "Nov 3, 2026", type: "past", scope: "Local · District",
       office: "Attorney General — District of Columbia",
-      note: "✅ RESULT (UNOFFICIAL): Brian Schwalb (D) won a second term, 211,417 votes (92.4%) to 15,823 for Manuel Rivera (R), with 1,587 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Brian Schwalb (D), elected in 2022, seeks a second four-year term after beating ANC commissioner J.P. Szymkowicz 90.6% to 8.9% in the primary. He faces immigration lawyer Manuel Rivera (R), a self-described 'unconventional Republican' and former conservative Democrat. Schwalb's suits against the federal police takeover and immigration actions frame the race.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Brian Schwalb (D) won a second term, 211,417 votes (92.4%) to 15,823 for Manuel Rivera (R), with 1,587 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Brian Schwalb (D), elected in 2022, seeks a second four-year term after beating ANC commissioner J.P. Szymkowicz 90.6% to 8.9% in the primary. He faces immigration lawyer Manuel Rivera (R), a self-described 'unconventional Republican' and former conservative Democrat. Schwalb's suits against the federal police takeover and immigration actions frame the race.",
       candidates: [
         { name: "Brian Schwalb (incumbent)", party: "D", winner: true,
           positions: [
@@ -547,7 +547,7 @@ const STATE_RACES = {
           ],
           differentiators: [
             "Former Justice Department trial attorney and Venable LLP managing partner (WJLA, June 2026)",
-            "115,909 votes (90.6%) in the primary (DCBOE-derived [Verify certified canvass])"
+            "115,909 votes (90.6%) in the primary (DCBOE certified results report, July 17, 2026)"
           ],
           supporters: ["The office that stood up to the federal police takeover; balances accountability with youth intervention (WJLA, June 2026)"],
           opponents: [
@@ -562,7 +562,7 @@ const STATE_RACES = {
           ],
           differentiators: [
             "Immigration lawyer with about 40 years' experience; former conservative Democrat who helped establish DC's workers'-compensation law for undocumented workers (Washingtonian, Aug 17, 2026)",
-            "Won the Republican primary with 2,530 votes over write-ins (DCBOE-derived [Verify certified])"
+            "Won the Republican primary with 2,530 votes over write-ins (DCBOE certified results report, July 17, 2026)"
           ],
           supporters: ["Victim-focused priorities and a check on litigation spending (WJLA, June 2026)"],
           opponents: ["A longshot; his conciliatory stance on federal intervention is out of step with a city that fought the takeover (Washingtonian, Aug 17, 2026)"] }
@@ -571,13 +571,13 @@ const STATE_RACES = {
     {
       key: "council-chair", date: "Nov 3, 2026", type: "past", scope: "Local · District",
       office: "Chairman of the Council — District of Columbia",
-      note: "✅ RESULT (UNOFFICIAL): Phil Mendelson (D) won a fifth term as chairman, 207,857 votes (92.9%) to 13,437 for Abi-Ananiah Prudent (R), with 2,520 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Phil Mendelson (D), chairman since 2012, seeks a fifth term; he took 95.8% in the Democratic primary. The Office of Campaign Finance fined him and his committee $4,000 for printing campaign material on government printers [Verify — OCF order and Washington City Paper report seen only in search summaries]. Challenger Abi-Ananiah Prudent (R) is a faith-based organizer who moved to DC two years ago. ⚠ Former Councilmember Jack Evans announced a primary run in January (Hill Rag, Jan 28, 2026) — [Verify] whether he appeared on the June ballot.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Phil Mendelson (D) won a fifth term as chairman, 207,857 votes (92.9%) to 13,437 for Abi-Ananiah Prudent (R), with 2,520 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Phil Mendelson (D), chairman since 2012, seeks a fifth term; he took 95.8% in the Democratic primary. The Office of Campaign Finance fined him and his committee $4,000 for printing campaign material on government printers [Verify — OCF order and Washington City Paper report seen only in search summaries]. Challenger Abi-Ananiah Prudent (R) is a faith-based organizer who moved to DC two years ago. ⚠ Former Councilmember Jack Evans announced a primary run in January (Hill Rag, Jan 28, 2026) — [Verify] whether he appeared on the June ballot.",
       candidates: [
         { name: "Phil Mendelson (incumbent)", party: "D", winner: true,
           positions: ["[Verify] 2026 platform not yet read"],
           differentiators: [
             "Council chairman since 2012, on the Council since 1999",
-            "104,316 votes (95.8%) in the primary (DCBOE-derived [Verify certified canvass])",
+            "104,316 votes (95.8%) in the primary (DCBOE certified results report, July 17, 2026)",
             "Endorsed by UFCW Local 400 and the Capital Stonewall Democrats [Verify]"
           ],
           supporters: ["Institutional steadiness as the Council manages a federal takeover fight and a new mayor [Verify — structural argument]"],
@@ -592,13 +592,13 @@ const STATE_RACES = {
     {
       key: "council-at-large", date: "Nov 3, 2026", type: "past", scope: "Local · District",
       office: "Council At-Large — two seats",
-      note: "✅ RESULT (UNOFFICIAL): Oye Owolewa (D) and Elissa Silverman (I) won the two seats. First choices: Owolewa 160,216 (69.4%), Silverman 48,094 (20.8%), Darrell Green (R) 13,453 (5.8%), Darryl Moch (Statehood Green) 7,722 (3.4%), write-ins 1,362 (DCBOE pre-certified results report, Nov 20, 2026). In the ranked-choice tally Owolewa finished with 140,002 (75.7%) and Silverman with 45,060 (24.3%) (WUSA9 results; FairVote, Nov 17, 2026, citing DCBOE's preliminary tally). ⚠ CORRECTION: this card earlier listed three more independents (Joseph Jackson, Nina Taylor, Danielle Urey) from DCBOE's July 15 roster; they do not appear as ballot candidates in DCBOE's results report and have been removed. The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Two of the four at-large seats are up: Anita Bonds (D) is retiring, and the seat Kenyan McDuffie (I) vacated to run for mayor was filled in a June 16 special election by former Councilmember Elissa Silverman (I), who now seeks a full term. Under the Home Rule Act no more than two of the four at-large seats may be held by the majority party, so in practice one of the two seats filled each cycle goes to the top non-Democratic finisher [Verify the statutory wording and how ranked-choice tabulation applies to a two-seat race]. Democratic nominee Oye Owolewa, the outgoing shadow representative, won an eight-round ranked-choice primary. On the November ballot, independent Silverman, Republican Darrell Green and Statehood Green Darryl Moch competed for the non-Democratic seat.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Oye Owolewa (D) and Elissa Silverman (I) won the two seats. First choices: Owolewa 160,216 (69.4%), Silverman 48,094 (20.8%), Darrell Green (R) 13,453 (5.8%), Darryl Moch (Statehood Green) 7,722 (3.4%), write-ins 1,362 (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). In the ranked-choice tally Owolewa finished with 140,002 (75.7%) and Silverman with 45,060 (24.3%) (WUSA9 results; FairVote, Nov 17, 2026, citing DCBOE's preliminary tally); DCBOE's certified results page shows both elected after 4 ranked-choice rounds. ⚠ CORRECTION: this card earlier listed three more independents (Joseph Jackson, Nina Taylor, Danielle Urey) from DCBOE's July 15 roster; they do not appear as ballot candidates in DCBOE's results report and have been removed. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Two of the four at-large seats are up: Anita Bonds (D) is retiring, and the seat Kenyan McDuffie (I) vacated to run for mayor was filled in a June 16 special election by former Councilmember Elissa Silverman (I), who now seeks a full term. Under the Home Rule Act no more than two of the four at-large seats may be held by the majority party, so in practice one of the two seats filled each cycle goes to the top non-Democratic finisher [Verify the statutory wording and how ranked-choice tabulation applies to a two-seat race]. Democratic nominee Oye Owolewa, the outgoing shadow representative, won an eight-round ranked-choice primary. On the November ballot, independent Silverman, Republican Darrell Green and Statehood Green Darryl Moch competed for the non-Democratic seat.",
       candidates: [
         { name: "Oye Owolewa", party: "D", winner: true,
           positions: ["Affordable housing (Hill Rag, Jan 15, 2026)", "DC statehood advocacy (Hill Rag, Jan 15, 2026)", "Traffic safety (Hill Rag, Jan 15, 2026)"],
           differentiators: [
             "DC's shadow representative since 2021; pharmacist; former ANC commissioner; son of Nigerian immigrants (WTOP, June 22, 2026)",
-            "Won the primary in the final round with 50.9% over Lisa Raymond (27.8%) after starting at 34.4% (WTOP, June 22, 2026 [Verify certified rounds])"
+            "Won the primary in the final round with 50.9% over Lisa Raymond (27.8%) after starting at 34.6% of first choices (DCBOE certified results report, July 17, 2026; final-round figures from WTOP, June 22, 2026 [Verify certified rounds])"
           ],
           supporters: ["A proven statehood advocate with a city-wide base (WTOP, June 22, 2026)"],
           opponents: ["Started the primary with barely a third of first choices in a nine-way field (WTOP, June 22, 2026)"] },
@@ -609,7 +609,7 @@ const STATE_RACES = {
             "Author of DC's 2016 paid family leave law; budget oversight and labor protections [Verify]"
           ],
           differentiators: [
-            "At-large member 2015–2023 and a former journalist; won the June 16 special election with 55.4% (73,246 votes) over interim appointee Doni Crawford (25.8%) and Jacque Patterson (17.8%); sworn in July 17, 2026 (DCBOE-derived [Verify certified])",
+            "At-large member 2015–2023 and a former journalist; won the June 16 special election with 55.4% (73,246 votes) over interim appointee Doni Crawford (25.8%) and Jacque Patterson (17.8%); sworn in July 17, 2026 (DCBOE certified results report, July 17, 2026)",
             "Lost her 2022 reelection bid, finishing third"
           ],
           supporters: ["An independent watchdog with a labor and good-government record [Verify]"],
@@ -627,13 +627,13 @@ const STATE_RACES = {
     {
       key: "council-ward-1", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 1",
       office: "Council — Ward 1 (OPEN SEAT)",
-      note: "✅ RESULT (UNOFFICIAL): Aparna Raj (D) won, 25,670 votes (86.2%) to 1,561 for Jett James Jasper (R), 1,133 for Ryan Prince (I) and 830 for Jude Crannitch (Statehood Green), with 596 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Brianne Nadeau (D) is not seeking a fourth term — the first open Ward 1 seat in 44 years [Verify — WUSA9, seen in a search summary]. Aparna Raj, a 32-year-old tenant organizer and former Metro DC DSA chair, won the Democratic primary in the fourth ranked-choice round with 52.3% over Miguel Trindade Deramo (26.7%). She faces a Republican, a Statehood Green and an independent in November.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Aparna Raj (D) won, 25,670 votes (86.2%) to 1,561 for Jett James Jasper (R), 1,133 for Ryan Prince (I) and 830 for Jude Crannitch (Statehood Green), with 596 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Brianne Nadeau (D) is not seeking a fourth term — the first open Ward 1 seat in 44 years [Verify — WUSA9, seen in a search summary]. Aparna Raj, a 32-year-old tenant organizer and former Metro DC DSA chair, won the Democratic primary in the fourth ranked-choice round with 52.3% over Miguel Trindade Deramo (26.7%). She faces a Republican, a Statehood Green and an independent in November.",
       candidates: [
         { name: "Aparna Raj", party: "D", winner: true,
           positions: ["Housing affordability and tenant protections (WTOP, June 22, 2026)"],
           differentiators: [
             "Tenant organizer; former chair of the Metro DC Democratic Socialists of America (WTOP, June 22, 2026)",
-            "Round 1: 47.4%; final (round 4): 52.3% (DCBOE-derived [Verify certified canvass])",
+            "Round 1: 47.4% (DCBOE certified results report, July 17, 2026); final (round 4): 52.3% (DCBOE-derived [Verify certified rounds])",
             "Backed by ATU Local 689, the Working Families Party and Sierra Club DC [Verify]"
           ],
           supporters: ["Heavy union and progressive support; a renter's voice for a renter-majority ward (WTOP, June 22, 2026)"],
@@ -649,22 +649,22 @@ const STATE_RACES = {
     {
       key: "council-ward-3", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 3",
       office: "Council — Ward 3",
-      note: "✅ RESULT (UNOFFICIAL): Matthew Frumin (D) won a second term unopposed on the ballot, 27,773 votes (96.3%) to 1,055 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Matt Frumin (D), first elected in 2022, was unopposed in the primary and is the only candidate on the November ballot; only write-ins oppose him (DCBOE roster, July 15, 2026).",
+      note: "✅ RESULT (CERTIFIED DEC 2): Matthew Frumin (D) won a second term unopposed on the ballot, 27,773 votes (96.3%) to 1,055 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Matt Frumin (D), first elected in 2022, was unopposed in the primary and is the only candidate on the November ballot; only write-ins oppose him (DCBOE roster, July 15, 2026).",
       candidates: [
         { name: "Matthew Frumin (incumbent)", party: "D", winner: true,
           positions: ["[Verify] platform not yet read"],
-          differentiators: ["16,123 votes (96.1%) in the primary (DCBOE-derived [Verify certified])", "Unopposed on the general-election ballot (DCBOE roster)"],
+          differentiators: ["16,123 votes (96.1%) in the primary (DCBOE certified results report, July 17, 2026)", "Unopposed on the general-election ballot (DCBOE roster)"],
           supporters: [], opponents: [] }
       ]
     },
     {
       key: "council-ward-5", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 5",
       office: "Council — Ward 5",
-      note: "✅ RESULT (UNOFFICIAL): Zachary Parker (D) won a second term, 29,635 votes (89.9%) to 2,043 for Joyce Robinson-Paul (Statehood Green) and 1,146 for Jeffrey Kihien-Palza (R), with 140 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Zachary Parker (D), first elected in 2022, won renomination with about 78% over Bernita Carmichael (about 14%) and Bridget French (about 7%) (51st, June 25, 2026 — uncertified [Verify DCBOE canvass]). He faces Peruvian-born debt-collection lawyer Jeffrey Kihien-Palza (R) and Statehood Green Joyce Robinson-Paul.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Zachary Parker (D) won a second term, 29,635 votes (89.9%) to 2,043 for Joyce Robinson-Paul (Statehood Green) and 1,146 for Jeffrey Kihien-Palza (R), with 140 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Zachary Parker (D), first elected in 2022, won renomination with about 78% over Bernita Carmichael (about 14%) and Bridget French (about 7%) (51st, June 25, 2026; confirmed by the DCBOE certified results report, July 17, 2026: 14,822 to 2,723 and 1,403). He faces Peruvian-born debt-collection lawyer Jeffrey Kihien-Palza (R) and Statehood Green Joyce Robinson-Paul.",
       candidates: [
         { name: "Zachary Parker (incumbent)", party: "D", winner: true,
           positions: ["[Verify] platform not yet read"],
-          differentiators: ["About 78% in the primary (51st, June 25, 2026 [Verify certified])", "Endorsed by IAFF Local 36 among others [Verify]"],
+          differentiators: ["About 78% in the primary (51st, June 25, 2026; DCBOE certified results report, July 17, 2026)", "Endorsed by IAFF Local 36 among others [Verify]"],
           supporters: [], opponents: [] },
         { name: "Jeffrey Kihien-Palza", party: "R", winner: false,
           positions: ["Rat abatement (Washingtonian, Aug 17, 2026)", "Supports a higher 'family wage' minimum wage (Washingtonian, Aug 17, 2026)", "Streamline eviction processes (Washingtonian, Aug 17, 2026)"],
@@ -676,11 +676,11 @@ const STATE_RACES = {
     {
       key: "council-ward-6", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 6",
       office: "Council — Ward 6",
-      note: "✅ RESULT (UNOFFICIAL): Charles Allen (D) won another term, 30,972 votes (89.1%) to 3,473 for Jorge Rice (R), with 323 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Charles Allen (D), on the Council since 2015, won renomination with about 76% over Gloria Nauden (about 18%) and Michael Murphy (about 6%) (51st, June 25, 2026 — uncertified [Verify]). He faces Jorge Rice (R), a federal-agency conflict mediator who entered politics after being assaulted on the streetcar in 2024.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Charles Allen (D) won another term, 30,972 votes (89.1%) to 3,473 for Jorge Rice (R), with 323 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Charles Allen (D), on the Council since 2015, won renomination with about 76% over Gloria Nauden (about 18%) and Michael Murphy (about 6%) (51st, June 25, 2026 — uncertified [Verify]). He faces Jorge Rice (R), a federal-agency conflict mediator who entered politics after being assaulted on the streetcar in 2024.",
       candidates: [
         { name: "Charles Allen (incumbent)", party: "D", winner: true,
           positions: ["[Verify] platform not yet read"],
-          differentiators: ["About 76% in the primary (51st, June 25, 2026 [Verify certified])", "Organized-labor backing [Verify]"],
+          differentiators: ["About 76% in the primary (51st, June 25, 2026; DCBOE certified results report, July 17, 2026)", "Organized-labor backing [Verify]"],
           supporters: [], opponents: [] },
         { name: "Jorge Rice", party: "R", winner: false,
           positions: ["Crime reduction and local accountability (Washingtonian, Aug 17, 2026)"],
@@ -691,11 +691,11 @@ const STATE_RACES = {
     {
       key: "shadow-senator", date: "Nov 3, 2026", type: "past", scope: "Federal · At-Large",
       office: "U.S. Senator (Shadow) — District of Columbia",
-      note: "✅ RESULT (UNOFFICIAL): Paul Strauss (D) won another term, 205,862 votes (92.1%) to 15,054 for Robert Simmons (R), with 2,555 write-ins (DCBOE pre-certified results report, Nov 20, 2026). ⚠ CORRECTION: this card earlier said Strauss was the only name on the November ballot; DCBOE's results report lists Republican Robert Simmons as well. The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: An unpaid lobbying post recognized only by the District; the holder is not seated in the Senate. Paul Strauss (D), shadow senator since 1997, seeks another six-year term; he took 97.3% in the primary (DCBOE roster, July 15, 2026).",
+      note: "✅ RESULT (CERTIFIED DEC 2): Paul Strauss (D) won another term, 205,862 votes (92.1%) to 15,054 for Robert Simmons (R), with 2,555 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). ⚠ CORRECTION: this card earlier said Strauss was the only name on the November ballot; DCBOE's results report lists Republican Robert Simmons as well. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: An unpaid lobbying post recognized only by the District; the holder is not seated in the Senate. Paul Strauss (D), shadow senator since 1997, seeks another six-year term; he took 97.3% in the primary (DCBOE roster, July 15, 2026).",
       candidates: [
         { name: "Paul Strauss (incumbent)", party: "D", winner: true,
           positions: ["DC statehood advocacy in Congress"],
-          differentiators: ["102,765 votes (97.3%) in the primary; the Republican and Statehood Green primaries produced write-ins only (DCBOE-derived [Verify certified])"],
+          differentiators: ["102,765 votes (97.3%) in the primary; the Republican and Statehood Green primaries produced write-ins only (DCBOE certified results report, July 17, 2026)"],
           supporters: [], opponents: [] },
         { name: "Robert Simmons", party: "R", winner: false,
           positions: [],
@@ -706,11 +706,11 @@ const STATE_RACES = {
     {
       key: "shadow-representative", date: "Nov 3, 2026", type: "past", scope: "Federal · At-Large",
       office: "U.S. Representative (Shadow) — District of Columbia (OPEN SEAT)",
-      note: "✅ RESULT (UNOFFICIAL): Franklin Garcia (D) won, 206,039 votes (93.1%) to 12,928 for Ciprian Ivanof (R), with 2,393 write-ins (DCBOE pre-certified results report, Nov 20, 2026). ⚠ CORRECTION: this card earlier said Garcia was the only name on the November ballot; DCBOE's results report lists Republican Ciprian Ivanof as well. The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Incumbent Oye Owolewa (D) announced on Aug 22, 2025 that he would not seek reelection and instead ran for Council at-large [Verify — WTOP, seen in a search summary]. Franklin Garcia (D), who held the post from 2015 to 2021, won the primary with 97.9% (DCBOE roster).",
+      note: "✅ RESULT (CERTIFIED DEC 2): Franklin Garcia (D) won, 206,039 votes (93.1%) to 12,928 for Ciprian Ivanof (R), with 2,393 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). ⚠ CORRECTION: this card earlier said Garcia was the only name on the November ballot; DCBOE's results report lists Republican Ciprian Ivanof as well. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Incumbent Oye Owolewa (D) announced on Aug 22, 2025 that he would not seek reelection and instead ran for Council at-large [Verify — WTOP, seen in a search summary]. Franklin Garcia (D), who held the post from 2015 to 2021, won the primary with 97.9% (DCBOE roster).",
       candidates: [
         { name: "Franklin Garcia", party: "D", winner: true,
           positions: ["DC statehood advocacy [Verify 2026 platform]"],
-          differentiators: ["Shadow representative 2015–2021; 2020 Council candidate", "99,964 votes (97.9%) in the primary (DCBOE-derived [Verify certified])"],
+          differentiators: ["Shadow representative 2015–2021; 2020 Council candidate", "99,964 votes (97.9%) in the primary (DCBOE certified results report, July 17, 2026)"],
           supporters: [], opponents: [] },
         { name: "Ciprian Ivanof", party: "R", winner: false,
           positions: [],
@@ -721,22 +721,22 @@ const STATE_RACES = {
     {
       key: "sboe-ward-1", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 1",
       office: "State Board of Education — Ward 1",
-      note: "✅ RESULT (UNOFFICIAL): Ben Williams won unopposed on the ballot, 22,339 votes (98.4%) to 353 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Nonpartisan seat, four-year term. Four of the eight ward seats (1, 3, 5, 6) are up this year. Ben Williams, the incumbent (51st, Nov 5, 2026), was the only candidate on the ballot (DCBOE results report).",
+      note: "✅ RESULT (CERTIFIED DEC 2): Ben Williams won unopposed on the ballot, 22,339 votes (98.4%) to 353 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat, four-year term. Four of the eight ward seats (1, 3, 5, 6) are up this year. Ben Williams, the incumbent (51st, Nov 5, 2026), was the only candidate on the ballot (DCBOE results report).",
       candidates: [ { name: "Ben Williams", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] } ]
     },
     {
-      key: "sboe-ward-3", date: "Nov 3, 2026", type: "upcoming", scope: "Local · Ward 3",
+      key: "sboe-ward-3", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 3",
       office: "State Board of Education — Ward 3",
-      note: "⚠ NOT YET FINAL (as of Nov 23, 2026): incumbent Eric Goulet leads Aaron Wesolowski by 236 votes, 12,692 (49.9%) to 12,456 (49.0%), with 286 write-ins, in DCBOE's pre-certified count (DCBOE pre-certified results report, Nov 20, 2026). 51st reported Goulet appeared to have narrowly held the seat (51st, Nov 5, 2026), but his share of all first choices is just under 50% and no ranked-choice tally for this seat was found, so no winner is shown until the Board of Elections certifies (tentatively Dec 2, per the DCBOE 2026 general election calendar). Wesolowski outraised Goulet and was endorsed by the Washington Teachers' Union (51st, Nov 5, 2026). Nonpartisan seat; both candidates were on the ballot.",
+      note: "✅ RESULT (CERTIFIED DEC 2): incumbent Eric Goulet held the seat, 12,692 votes (49.9%) to 12,456 (49.0%) for Aaron Wesolowski, a 236-vote margin, with 286 write-ins (DCBOE certified results report, Dec 2, 2026; same totals as the Nov 20 pre-certified report). DCBOE's certified results page lists this seat as a regular two-candidate contest, not a ranked-choice tabulation, with Goulet first. Wesolowski outraised Goulet and was endorsed by the Washington Teachers' Union (51st, Nov 5, 2026). Nonpartisan seat; both candidates were on the ballot.",
       candidates: [
         { name: "Aaron Wesolowski", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
-        { name: "Eric Goulet", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] }
+        { name: "Eric Goulet", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] }
       ]
     },
     {
       key: "sboe-ward-5", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 5",
       office: "State Board of Education — Ward 5",
-      note: "✅ RESULT (UNOFFICIAL): Lynn Jennings won, 21,528 votes (76.4%) to 6,343 for Jon Alfuth, with 299 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Nonpartisan seat. Jon Alfuth and Lynn Jennings qualified (DCBOE roster, July 15, 2026) [Verify incumbent status].",
+      note: "✅ RESULT (CERTIFIED DEC 2): Lynn Jennings won, 21,528 votes (76.4%) to 6,343 for Jon Alfuth, with 299 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat. Jon Alfuth and Lynn Jennings qualified (DCBOE roster, July 15, 2026) [Verify incumbent status].",
       candidates: [
         { name: "Jon Alfuth", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
         { name: "Lynn Jennings", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] }
@@ -745,7 +745,7 @@ const STATE_RACES = {
     {
       key: "sboe-ward-6", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 6",
       office: "State Board of Education — Ward 6",
-      note: "✅ RESULT (UNOFFICIAL): Amber A. Williams won with a majority of first choices, 16,588 votes (57.2%), to 8,295 (28.6%) for Joshua Wiley and 3,699 for David Parker, with 441 write-ins (DCBOE pre-certified results report, Nov 20, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Nonpartisan seat. David Parker, Joshua Wiley and Amber A. Williams qualified (DCBOE roster, July 15, 2026) [Verify incumbent status].",
+      note: "✅ RESULT (CERTIFIED DEC 2): Amber A. Williams won with a majority of first choices, 16,588 votes (57.2%), to 8,295 (28.6%) for Joshua Wiley and 3,699 for David Parker, with 441 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat. David Parker, Joshua Wiley and Amber A. Williams qualified (DCBOE roster, July 15, 2026) [Verify incumbent status].",
       candidates: [
         { name: "David Parker", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
         { name: "Joshua Wiley", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
@@ -755,7 +755,7 @@ const STATE_RACES = {
     {
       key: "initiative-86", date: "Nov 3, 2026", type: "past", scope: "Ballot Measure · District",
       office: "Initiative Measure No. 86 — Prohibiting Force-Feeding of Birds Act (foie gras ban) (APPROVED)",
-      note: "✅ RESULT (UNOFFICIAL): APPROVED, 149,220 yes (73.2%) to 54,637 no (DCBOE pre-certified results report, Nov 20, 2026). The ban on producing and selling foie gras is set to take effect July 1, 2027, subject to Council funding and any legal challenge (51st, Nov 5, 2026). The Board of Elections tentatively certifies results Dec 2 (DCBOE 2026 general election calendar); results stay unofficial until then. Pre-election background: Would ban force-feeding birds to enlarge their livers and prohibit the commercial sale, distribution and importation of foie gras and similar products in DC, with fines of $1,000 to $5,000 per violation and license suspension for repeat offenders; effective July 1, 2027 if approved. DCBOE verified 31,726 valid signatures on Aug 5, 2026 against a 23,940 requirement [Verify — WTOP, Washingtonian and WJLA reports seen in search summaries; the measure is named on DCBOE's news page]. Backed by Pro-Animal DC; restaurant opposition has been reported [Verify organized opposition committee]. ⚠ The rent-freeze measure, Initiative 88, did NOT qualify — a landlord-industry lawsuit blocked signature gathering and it missed the deadline [Verify].",
+      note: "✅ RESULT (CERTIFIED DEC 2): APPROVED, 149,220 yes (73.2%) to 54,637 no (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The ban on producing and selling foie gras is set to take effect July 1, 2027, subject to Council funding and any legal challenge (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Would ban force-feeding birds to enlarge their livers and prohibit the commercial sale, distribution and importation of foie gras and similar products in DC, with fines of $1,000 to $5,000 per violation and license suspension for repeat offenders; effective July 1, 2027 if approved. DCBOE verified 31,726 valid signatures on Aug 5, 2026 against a 23,940 requirement [Verify — WTOP, Washingtonian and WJLA reports seen in search summaries; the measure is named on DCBOE's news page]. Backed by Pro-Animal DC; restaurant opposition has been reported [Verify organized opposition committee]. ⚠ The rent-freeze measure, Initiative 88, did NOT qualify — a landlord-industry lawsuit blocked signature gathering and it missed the deadline [Verify].",
       candidates: []
     },
 
@@ -763,7 +763,7 @@ const STATE_RACES = {
     {
       key: "primary-mayor", date: "Jun 16, 2026", type: "past", scope: "Local · District · Primary",
       office: "Mayor — Democratic Primary",
-      note: "DC's first ranked-choice mayoral primary ended in round one: Lewis George cleared 50% of first choices. Counting took days because of mail-ballot rules and ranked-choice tabulation; McDuffie conceded June 18 (NBC News). Totals are DCBOE-derived — [Verify against the DCBOE certified canvass and its certification date].",
+      note: "DC's first ranked-choice mayoral primary ended in round one: Lewis George cleared 50% of first choices. Counting took days because of mail-ballot rules and ranked-choice tabulation; McDuffie conceded June 18 (NBC News). Totals match the DCBOE certified results report, July 17, 2026.",
       candidates: [
         { name: "Janeese Lewis George", party: "D", winner: true, positions: [], differentiators: ["76,276 votes (54.1%)"], supporters: [], opponents: [] },
         { name: "Kenyan McDuffie", party: "D", winner: false, positions: [], differentiators: ["49,414 votes (35.1%); former at-large councilmember (I) who rejoined the Democratic Party to run; backed by Eric Holder, Tom Perez, Sen. Angela Alsobrooks and former mayors Pratt and Williams [Verify]"], supporters: [], opponents: [] },
@@ -777,7 +777,7 @@ const STATE_RACES = {
     {
       key: "primary-delegate", date: "Jun 16, 2026", type: "past", scope: "Federal · At-Large · Primary",
       office: "Delegate to the U.S. House — Democratic Primary (OPEN SEAT)",
-      note: "The first open delegate primary since 1990. Robert White won a first-round majority over Ward 2 Councilmember Brooke Pinto, former Microsoft executive Kinney Zalesne, Trent Holbrook and former NRC chairman Greg Jaczko. DCBOE-derived totals [Verify certified canvass].",
+      note: "The first open delegate primary since 1990. Robert White won a first-round majority over Ward 2 Councilmember Brooke Pinto, former Microsoft executive Kinney Zalesne, Trent Holbrook and former NRC chairman Greg Jaczko. Totals match the DCBOE certified results report, July 17, 2026.",
       candidates: [
         { name: "Robert White", party: "D", winner: true, positions: [], differentiators: ["86,871 votes (63.6%)"], supporters: [], opponents: [] },
         { name: "Brooke Pinto", party: "D", winner: false, positions: [], differentiators: ["28,550 votes (20.9%); Ward 2 councilmember"], supporters: [], opponents: [] },
@@ -789,17 +789,17 @@ const STATE_RACES = {
     {
       key: "primary-council-at-large", date: "Jun 16, 2026", type: "past", scope: "Local · District · Primary",
       office: "Council At-Large — Democratic Primary (OPEN SEAT)",
-      note: "Nine Democrats sought the seat Anita Bonds is vacating. Owolewa led round one with 34.4% and reached 50.9% in the eighth ranked-choice round (WTOP, June 22, 2026 [Verify certified rounds]). Only the final-round leaders are listed.",
+      note: "Nine Democrats sought the seat Anita Bonds is vacating. Owolewa led round one with 44,816 first choices (34.6%, DCBOE certified results report, July 17, 2026; WTOP's earlier count had 34.4%) and reached 50.9% in the eighth ranked-choice round (WTOP, June 22, 2026 [Verify certified rounds]). Only the final-round leaders are listed.",
       candidates: [
-        { name: "Oye Owolewa", party: "D", winner: true, positions: [], differentiators: ["Final round: 59,189 votes (50.9%); round 1: 34.4%"], supporters: [], opponents: [] },
+        { name: "Oye Owolewa", party: "D", winner: true, positions: [], differentiators: ["Final round: 59,189 votes (50.9%); round 1: 44,816 (34.6%)"], supporters: [], opponents: [] },
         { name: "Lisa Raymond", party: "D", winner: false, positions: [], differentiators: ["Final round: 27.8%; nonprofit major-gifts officer focused on child care, housing and home rule (Hill Rag, Jan 15, 2026)"], supporters: [], opponents: [] },
-        { name: "Kevin B. Chavous", party: "D", winner: false, positions: [], differentiators: ["Round 1: 13.3%; lawyer endorsed by retiring incumbent Anita Bonds (Hill Rag, Jan 15, 2026) [Verify final-round share]"], supporters: [], opponents: [] }
+        { name: "Kevin B. Chavous", party: "D", winner: false, positions: [], differentiators: ["Round 1: 16,957 (13.1%); lawyer endorsed by retiring incumbent Anita Bonds (Hill Rag, Jan 15, 2026) [Verify final-round share]"], supporters: [], opponents: [] }
       ]
     },
     {
       key: "special-council-at-large", date: "Jun 16, 2026", type: "past", scope: "Local · District · Special",
       office: "Council At-Large — Special Election (remainder of the McDuffie term)",
-      note: "Held the same day as the primary to fill the non-Democratic at-large seat Kenyan McDuffie resigned on Jan 5, 2026 to run for mayor; the Council had appointed Doni Crawford as interim member. All three candidates ran as independents. Silverman was sworn in July 17, 2026 after certification and must win again on Nov 3 for a full term (DCBOE manual-audit notice, July 16, 2026 [Verify certified totals]).",
+      note: "Held the same day as the primary to fill the non-Democratic at-large seat Kenyan McDuffie resigned on Jan 5, 2026 to run for mayor; the Council had appointed Doni Crawford as interim member. All three candidates ran as independents. Silverman was sworn in July 17, 2026 after certification and must win again on Nov 3 for a full term (DCBOE manual-audit notice, July 16, 2026; totals match the DCBOE certified results report, July 17, 2026).",
       candidates: [
         { name: "Elissa Silverman", party: "I", winner: true, positions: [], differentiators: ["73,246 votes (55.4%)"], supporters: [], opponents: [] },
         { name: "Doni Crawford", party: "I", winner: false, positions: [], differentiators: ["34,080 votes (25.8%); interim appointee"], supporters: [], opponents: [] },
@@ -809,7 +809,7 @@ const STATE_RACES = {
     {
       key: "primary-attorney-general", date: "Jun 16, 2026", type: "past", scope: "Local · District · Primary",
       office: "Attorney General — Democratic Primary",
-      note: "Schwalb beat Foxhall ANC commissioner J.P. Szymkowicz, who ran on 'crime, crime, crime' and juvenile detention (WJLA, June 2026). DCBOE-derived totals [Verify certified].",
+      note: "Schwalb beat Foxhall ANC commissioner J.P. Szymkowicz, who ran on 'crime, crime, crime' and juvenile detention (WJLA, June 2026). Totals match the DCBOE certified results report, July 17, 2026.",
       candidates: [
         { name: "Brian Schwalb (incumbent)", party: "D", winner: true, positions: [], differentiators: ["115,909 votes (90.6%)"], supporters: [], opponents: [] },
         { name: "J.P. Szymkowicz", party: "D", winner: false, positions: [], differentiators: ["11,381 votes (8.9%)"], supporters: [], opponents: [] }
@@ -818,13 +818,13 @@ const STATE_RACES = {
     {
       key: "primary-council-ward-1", date: "Jun 16, 2026", type: "past", scope: "Local · Ward 1 · Primary",
       office: "Council — Ward 1 Democratic Primary (OPEN SEAT)",
-      note: "A five-way ranked-choice race for Brianne Nadeau's open seat, decided in round four. DCBOE-derived totals [Verify certified].",
+      note: "A five-way ranked-choice race for Brianne Nadeau's open seat, decided in round four [Verify certified rounds]. Round-1 totals are from the DCBOE certified results report, July 17, 2026; later-round totals are DCBOE-derived.",
       candidates: [
-        { name: "Aparna Raj", party: "D", winner: true, positions: [], differentiators: ["Round 1: 9,203 (47.4%); round 4: 9,729 (52.3%)"], supporters: [], opponents: [] },
+        { name: "Aparna Raj", party: "D", winner: true, positions: [], differentiators: ["Round 1: 9,202 (47.4%); round 4: 9,729 (52.3%)"], supporters: [], opponents: [] },
         { name: "Miguel Trindade Deramo", party: "D", winner: false, positions: [], differentiators: ["Round 4: 4,967 (26.7%)"], supporters: [], opponents: [] },
         { name: "Rashida Brown", party: "D", winner: false, positions: [], differentiators: ["Round 4: 3,906 (21.0%)"], supporters: [], opponents: [] },
-        { name: "Jackie Reyes-Yanes", party: "D", winner: false, positions: [], differentiators: ["1,739 (9.0%); eliminated in round 3"], supporters: [], opponents: [] },
-        { name: "Terry Lynch", party: "D", winner: false, positions: [], differentiators: ["1,045 (5.4%); eliminated in round 2"], supporters: [], opponents: [] }
+        { name: "Jackie Reyes-Yanes", party: "D", winner: false, positions: [], differentiators: ["1,738 (9.0%) in round 1; eliminated in round 3"], supporters: [], opponents: [] },
+        { name: "Terry Lynch", party: "D", winner: false, positions: [], differentiators: ["1,044 (5.4%) in round 1; eliminated in round 2"], supporters: [], opponents: [] }
       ]
     }
   ],

@@ -1721,3 +1721,17 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0**. Voices unchanged (0 gaps).
 
 2026-11-24 | 4 pages | Wave 122 | Free web (0 Grok). Auto-publish after green tests.
+
+## 2026-12-03 - Wave 124 (Thursday daily, results week 5)
+
+### Research (free web; Grok 0)
+- **Certifications:** KS State Board of Canvassers certified Dec 1 (SoS release Dec 1; official totals PDF sos.ks.gov/elections/26elec/2026-General-Election-Official-Vote-Totals.pdf). DCBOE certified Dec 2 (certified results PDF + results page "Certified Results", last updated Dec 2 11:37 a.m.). WA SoS certification event Dec 3 (TVW listing) - not yet held at run time.
+- **Results carded:** KS statewide + US House + 7 retention totals (official PDF). KS SoS AP call + Day concession (KSNT Nov 17). DC Ward 3 SBOE Goulet (DCBOE certified). DC June primary totals checked vs DCBOE certified primary PDF (July 17). MN-1 recount progress (Post Bulletin Dec 3; KTTC Dec 2).
+- **Checked, no page change:** NC HD-62 Headen (WXII/FOX8/HPE Dec 1, N&O Nov 24) and DA D21 - not on nc.html. MI recount window closed Nov 25.
+- **Aggregators seen, NOT used:** futureballot.com, spectrumvote, election.org.
+
+### Edits
+- 3 pages: ks, mn ("December 3, 2026 (Wave 124)"), state.html ("December 3, 2026").
+- Verify **0 -> 0** on built pages; state.html (DC) 87 -> 69.
+
+2026-12-03 | 3 pages | Wave 124 | Free web (0 Grok). Auto-publish after green tests.
