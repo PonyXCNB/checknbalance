@@ -289,7 +289,7 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-crest"><strong id="footer-crest">Elections Hub</strong> · A civic side-project, not affiliated with any government agency.</div>
-    <div class="footer-meta">Last updated: <span id="last-updated">December 3, 2026</span></div>
+    <div class="footer-meta">Last updated: <span id="last-updated">December 4, 2026</span></div>
   </div>
 </footer>
 
@@ -339,7 +339,7 @@ const CAP = {
 const params = new URLSearchParams(window.location.search);
 const abbr = (params.get("state") || "").toUpperCase();
 if (!STATES[abbr]) { window.location.replace("index.html#map"); throw new Error("redirecting home: unknown state " + JSON.stringify(abbr)); }
-const SITE_META = { lastUpdated: "December 3, 2026" };
+const SITE_META = { lastUpdated: "December 4, 2026" };
 
 const STATE = STATES[abbr];
 const FIPS = STATE.f;
@@ -400,8 +400,8 @@ const SEN_SPECIAL = {
 };
 // Senate races with verified open-seat / battleground notes
 const SEN_NOTES = {
-  TX: "Open contest for the Class 2 seat: Attorney General Ken Paxton (R) defeated Sen. John Cornyn in the May 26 Republican runoff and faces state Rep. James Talarico (D) [Verify — from a review-stage web check, not yet read from the Texas Secretary of State].",
-  AK: "Ranked-choice general election among the top four from the Aug 18 primary — Sen. Dan Sullivan (R), former Rep. Mary Peltola (D) and an unrelated candidate also named Daniel Sullivan advanced; check the full name on your ballot [Verify — Alaska Division of Elections results not yet read].",
+  TX: "Open seat — Sen. John Cornyn lost the Republican primary (Cook Political Report, Aug 20, 2026). ✅ RESULT (UNOFFICIAL): James Talarico (D) defeated Attorney General Ken Paxton (R), per the Associated Press race call (AP, Nov 3-4, 2026; Texas Tribune).",
+  AK: "✅ RESULT (CERTIFIED NOV 23): Former Rep. Mary Peltola (D) defeated Sen. Dan Sullivan (R), per the Associated Press race call on Nov 17, 2026; she cleared 50% of first-choice votes, so no ranked-choice tabulation was needed. The Division of Elections certified the results on Nov 23 and Sullivan conceded Nov 24 (Alaska Beacon, Nov 24, 2026).",
   KY: "Open seat — Mitch McConnell (R) is retiring.",
   IL: "Open seat — Dick Durbin (D) is retiring.",
   NH: "Open seat — Jeanne Shaheen (D) is retiring.",
@@ -415,8 +415,8 @@ const SEN_NOTES = {
 const GOV_2026 = new Set(["AL","AK","AZ","AR","CA","CO","CT","FL","GA","HI","ID","IL","IA","KS","ME","MD","MA","MI","MN","NE","NV","NH","NM","NY","OH","OK","OR","PA","RI","SC","SD","TN","TX","VT","WI","WY"]);
 // Governor races with verified open-seat notes (term limits / announced retirements)
 const GOV_NOTES = {
-  CA: "Open seat — Gavin Newsom (D) is term-limited. The June 2 top-two primary advanced Xavier Becerra (D) and Steve Hilton (R) [Verify — from a review-stage web check].",
-  TX: "Gov. Greg Abbott (R) is seeking a fourth term [Verify the Democratic nominee].",
+  CA: "Open seat — Gavin Newsom (D) is term-limited. ✅ RESULT (UNOFFICIAL): Xavier Becerra (D) defeated Steve Hilton (R), who acknowledged his loss on election night; the two had emerged from the June top-two primary (BBC News, Nov 4, 2026). California results stay unofficial until the Secretary of State certifies them.",
+  TX: "✅ RESULT (UNOFFICIAL): Gina Hinojosa (D) defeated Gov. Greg Abbott (R), who was seeking a fourth term, per the Associated Press race call (AP, Nov 3-4, 2026; NPR).",
   CO: "Open seat — Jared Polis (D) is term-limited.",
   KS: "Open seat — Laura Kelly (D) is term-limited.",
   ME: "Open seat — Janet Mills (D) is term-limited.",
@@ -460,7 +460,7 @@ const STATE_RACES = {
     {
       key: "delegate", date: "Nov 3, 2026", type: "past", scope: "Federal · At-Large",
       office: "Delegate to the U.S. House — District of Columbia (OPEN SEAT)",
-      note: "✅ RESULT (CERTIFIED DEC 2): Robert White (D) won, 201,900 votes (87.1%) to 14,680 for Denise Rosado (R) and 13,608 for Kymone Freeman (Statehood Green), with 1,533 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). He is DC's first new delegate in 35 years; he resigned his at-large Council seat on Nov 2 over an eligibility question (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Eleanor Holmes Norton (D), delegate since 1991, ended her reelection campaign on Jan 26, 2026 after months of questions about her health [Verify — reported by NPR and the Washington Blade; read only in search summaries]. At-large Councilmember Robert White won the June 16 Democratic primary with 63.6% in a five-way field. In a city that gave Kamala Harris about 90% in 2024, the Democratic nominee is the overwhelming favorite.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Robert White (D) won, 201,900 votes (87.1%) to 14,680 for Denise Rosado (R) and 13,608 for Kymone Freeman (Statehood Green), with 1,533 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). He is DC's first new delegate in 35 years; he resigned his at-large Council seat on Nov 2 over an eligibility question (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Eleanor Holmes Norton (D), delegate since 1991, ended her reelection campaign on Jan 25, 2026, when her committee filed a termination report with the FEC, after months of pressure over her age and concerns about her cognitive state (Axios, Jan 25, 2026). At-large Councilmember Robert White won the June 16 Democratic primary with 63.6% in a five-way field. In a city that gave Kamala Harris about 90% in 2024, the Democratic nominee is the overwhelming favorite.",
       candidates: [
         { name: "Robert White", party: "D", winner: true,
           positions: [
@@ -571,7 +571,7 @@ const STATE_RACES = {
     {
       key: "council-chair", date: "Nov 3, 2026", type: "past", scope: "Local · District",
       office: "Chairman of the Council — District of Columbia",
-      note: "✅ RESULT (CERTIFIED DEC 2): Phil Mendelson (D) won a fifth term as chairman, 207,857 votes (92.9%) to 13,437 for Abi-Ananiah Prudent (R), with 2,520 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Phil Mendelson (D), chairman since 2012, seeks a fifth term; he took 95.8% in the Democratic primary. The Office of Campaign Finance fined him and his committee $4,000 for printing campaign material on government printers [Verify — OCF order and Washington City Paper report seen only in search summaries]. Challenger Abi-Ananiah Prudent (R) is a faith-based organizer who moved to DC two years ago. ⚠ Former Councilmember Jack Evans announced a primary run in January (Hill Rag, Jan 28, 2026) — [Verify] whether he appeared on the June ballot.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Phil Mendelson (D) won a fifth term as chairman, 207,857 votes (92.9%) to 13,437 for Abi-Ananiah Prudent (R), with 2,520 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Phil Mendelson (D), chairman since 2012, seeks a fifth term; he took 95.8% in the Democratic primary. The Office of Campaign Finance fined him and his committee $4,000 for using District government resources for campaign-related purposes, after his written admission, and ordered him to complete ethics training (Office of Campaign Finance order, May 19, 2026). Challenger Abi-Ananiah Prudent (R) is a faith-based organizer who moved to DC two years ago. ⚠ Former Councilmember Jack Evans announced a primary run in January (Hill Rag, Jan 28, 2026) — he did not appear on the June ballot: the certified Democratic chairman primary lists only Mendelson and write-ins (DCBOE certified results report, July 17, 2026).",
       candidates: [
         { name: "Phil Mendelson (incumbent)", party: "D", winner: true,
           positions: ["[Verify] 2026 platform not yet read"],
@@ -581,7 +581,7 @@ const STATE_RACES = {
             "Endorsed by UFCW Local 400 and the Capital Stonewall Democrats [Verify]"
           ],
           supporters: ["Institutional steadiness as the Council manages a federal takeover fight and a new mayor [Verify — structural argument]"],
-          opponents: ["Fined $4,000 by the Office of Campaign Finance for using government resources for campaign printing [Verify]"] },
+          opponents: ["Fined $4,000 by the Office of Campaign Finance for using District government resources for campaign-related purposes (OCF order, May 19, 2026)"] },
         { name: "Abi-Ananiah Prudent", party: "R", winner: false,
           positions: ["Address crime through a faith-based approach; a 'resident-first', accountable government (Washingtonian, Aug 17, 2026)"],
           differentiators: ["Georgia native and Navy Yard resident, formerly with Concerned Women for America; moved to DC two years ago (Washingtonian, Aug 17, 2026)"],
@@ -598,7 +598,7 @@ const STATE_RACES = {
           positions: ["Affordable housing (Hill Rag, Jan 15, 2026)", "DC statehood advocacy (Hill Rag, Jan 15, 2026)", "Traffic safety (Hill Rag, Jan 15, 2026)"],
           differentiators: [
             "DC's shadow representative since 2021; pharmacist; former ANC commissioner; son of Nigerian immigrants (WTOP, June 22, 2026)",
-            "Won the primary in the final round with 50.9% over Lisa Raymond (27.8%) after starting at 34.6% of first choices (DCBOE certified results report, July 17, 2026; final-round figures from WTOP, June 22, 2026 [Verify certified rounds])"
+            "Won the primary in the final round with 50.9% over Lisa Raymond (27.8%) after starting at 34.6% of first choices (round 1 from the DCBOE certified results report, July 17, 2026; final round 59,189 to 32,284 from the DCBOE certified RCV round-by-round report, July 17, 2026)"
           ],
           supporters: ["A proven statehood advocate with a city-wide base (WTOP, June 22, 2026)"],
           opponents: ["Started the primary with barely a third of first choices in a nine-way field (WTOP, June 22, 2026)"] },
@@ -627,13 +627,13 @@ const STATE_RACES = {
     {
       key: "council-ward-1", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 1",
       office: "Council — Ward 1 (OPEN SEAT)",
-      note: "✅ RESULT (CERTIFIED DEC 2): Aparna Raj (D) won, 25,670 votes (86.2%) to 1,561 for Jett James Jasper (R), 1,133 for Ryan Prince (I) and 830 for Jude Crannitch (Statehood Green), with 596 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Brianne Nadeau (D) is not seeking a fourth term — the first open Ward 1 seat in 44 years [Verify — WUSA9, seen in a search summary]. Aparna Raj, a 32-year-old tenant organizer and former Metro DC DSA chair, won the Democratic primary in the fourth ranked-choice round with 52.3% over Miguel Trindade Deramo (26.7%). She faces a Republican, a Statehood Green and an independent in November.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Aparna Raj (D) won, 25,670 votes (86.2%) to 1,561 for Jett James Jasper (R), 1,133 for Ryan Prince (I) and 830 for Jude Crannitch (Statehood Green), with 596 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Brianne Nadeau (D) is not seeking a fourth term — the first open Ward 1 seat in 43 years (WUSA9, Sept 25, 2025). Aparna Raj, a 32-year-old tenant organizer and former Metro DC DSA chair, won the Democratic primary in the fourth ranked-choice round with 52.3% over Miguel Trindade Deramo (26.7%). She faces a Republican, a Statehood Green and an independent in November.",
       candidates: [
         { name: "Aparna Raj", party: "D", winner: true,
           positions: ["Housing affordability and tenant protections (WTOP, June 22, 2026)"],
           differentiators: [
             "Tenant organizer; former chair of the Metro DC Democratic Socialists of America (WTOP, June 22, 2026)",
-            "Round 1: 47.4% (DCBOE certified results report, July 17, 2026); final (round 4): 52.3% (DCBOE-derived [Verify certified rounds])",
+            "Round 1: 47.4% (DCBOE certified results report, July 17, 2026); final (round 4): 9,729 votes, 52.3% (DCBOE certified RCV round-by-round report, July 17, 2026)",
             "Backed by ATU Local 689, the Working Families Party and Sierra Club DC [Verify]"
           ],
           supporters: ["Heavy union and progressive support; a renter's voice for a renter-majority ward (WTOP, June 22, 2026)"],
@@ -676,7 +676,7 @@ const STATE_RACES = {
     {
       key: "council-ward-6", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 6",
       office: "Council — Ward 6",
-      note: "✅ RESULT (CERTIFIED DEC 2): Charles Allen (D) won another term, 30,972 votes (89.1%) to 3,473 for Jorge Rice (R), with 323 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Charles Allen (D), on the Council since 2015, won renomination with about 76% over Gloria Nauden (about 18%) and Michael Murphy (about 6%) (51st, June 25, 2026 — uncertified [Verify]). He faces Jorge Rice (R), a federal-agency conflict mediator who entered politics after being assaulted on the streetcar in 2024.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Charles Allen (D) won another term, 30,972 votes (89.1%) to 3,473 for Jorge Rice (R), with 323 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Charles Allen (D), on the Council since 2015, won renomination in round one with 75.7% over Gloria Nauden (17.9%) and Michael Murphy (6.0%) (DCBOE certified RCV round-by-round report, July 17, 2026). He faces Jorge Rice (R), a federal-agency conflict mediator who entered politics after being assaulted on the streetcar in 2024.",
       candidates: [
         { name: "Charles Allen (incumbent)", party: "D", winner: true,
           positions: ["[Verify] platform not yet read"],
@@ -789,11 +789,11 @@ const STATE_RACES = {
     {
       key: "primary-council-at-large", date: "Jun 16, 2026", type: "past", scope: "Local · District · Primary",
       office: "Council At-Large — Democratic Primary (OPEN SEAT)",
-      note: "Nine Democrats sought the seat Anita Bonds is vacating. Owolewa led round one with 44,816 first choices (34.6%, DCBOE certified results report, July 17, 2026; WTOP's earlier count had 34.4%) and reached 50.9% in the eighth ranked-choice round (WTOP, June 22, 2026 [Verify certified rounds]). Only the final-round leaders are listed.",
+      note: "Nine Democrats sought the seat Anita Bonds is vacating. Owolewa led round one with 44,816 first choices (34.6%, DCBOE certified results report, July 17, 2026; WTOP's earlier count had 34.4%) and reached 50.9% in the eighth ranked-choice round (59,189 votes; DCBOE certified RCV round-by-round report, July 17, 2026). Only the final-round leaders are listed.",
       candidates: [
         { name: "Oye Owolewa", party: "D", winner: true, positions: [], differentiators: ["Final round: 59,189 votes (50.9%); round 1: 44,816 (34.6%)"], supporters: [], opponents: [] },
-        { name: "Lisa Raymond", party: "D", winner: false, positions: [], differentiators: ["Final round: 27.8%; nonprofit major-gifts officer focused on child care, housing and home rule (Hill Rag, Jan 15, 2026)"], supporters: [], opponents: [] },
-        { name: "Kevin B. Chavous", party: "D", winner: false, positions: [], differentiators: ["Round 1: 16,957 (13.1%); lawyer endorsed by retiring incumbent Anita Bonds (Hill Rag, Jan 15, 2026) [Verify final-round share]"], supporters: [], opponents: [] }
+        { name: "Lisa Raymond", party: "D", winner: false, positions: [], differentiators: ["Final round: 32,284 (27.8%); nonprofit major-gifts officer focused on child care, housing and home rule (Hill Rag, Jan 15, 2026)"], supporters: [], opponents: [] },
+        { name: "Kevin B. Chavous", party: "D", winner: false, positions: [], differentiators: ["Round 1: 16,957 (13.1%); final round: 24,750 (21.3%, DCBOE certified RCV round-by-round report, July 17, 2026); lawyer endorsed by retiring incumbent Anita Bonds (Hill Rag, Jan 15, 2026)"], supporters: [], opponents: [] }
       ]
     },
     {
@@ -818,7 +818,7 @@ const STATE_RACES = {
     {
       key: "primary-council-ward-1", date: "Jun 16, 2026", type: "past", scope: "Local · Ward 1 · Primary",
       office: "Council — Ward 1 Democratic Primary (OPEN SEAT)",
-      note: "A five-way ranked-choice race for Brianne Nadeau's open seat, decided in round four [Verify certified rounds]. Round-1 totals are from the DCBOE certified results report, July 17, 2026; later-round totals are DCBOE-derived.",
+      note: "A five-way ranked-choice race for Brianne Nadeau's open seat, decided in round four. Round-1 totals are from the DCBOE certified results report, July 17, 2026; round-4 totals are from the DCBOE certified RCV round-by-round report, July 17, 2026 (its round-1 counts run about 1 vote higher for some candidates).",
       candidates: [
         { name: "Aparna Raj", party: "D", winner: true, positions: [], differentiators: ["Round 1: 9,202 (47.4%); round 4: 9,729 (52.3%)"], supporters: [], opponents: [] },
         { name: "Miguel Trindade Deramo", party: "D", winner: false, positions: [], differentiators: ["Round 4: 4,967 (26.7%)"], supporters: [], opponents: [] },

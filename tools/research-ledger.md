@@ -1735,3 +1735,18 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html (DC) 87 -> 69.
 
 2026-12-03 | 3 pages | Wave 124 | Free web (0 Grok). Auto-publish after green tests.
+
+## 2026-12-04 - Wave 125 (Friday daily, results week 5)
+
+### Research (free web; Grok 0)
+- **Certifications:** WA SoS certified Dec 3 (sos.wa.gov news release Dec 3; MyNorthwest Dec 3). Certified totals from the SoS All Results Excel (results.votewa.gov cdn; API elections/washington/20261103, isOfficialResults true, asOf Dec 4 00:48 UTC).
+- **Results carded:** MN-1 recount complete, AP call Dec 3 (KSTP Dec 3 citing SoS recount results; FOX 9 Dec 3; Minnesota Reformer Dec 3). WA 18 cards relabeled certified. CA Gov Becerra (BBC Nov 4) in state.html note.
+- **DC markers:** DCBOE certified RCV CSVs (RCV/GetContestStats API, July 17 certified set); Axios Jan 25 (Norton); OCF order May 19 (Mendelson); WUSA9 Sept 25, 2025 (Ward 1 43 years); DCBOE certified primary (Evans absent).
+- **Aggregators seen, NOT used:** election.org, exa.ai, WAGOP results mirror, gsmglobalnews (conflicting per-side challenge split 96/49/7 vs FOX 9 "Finstad challenged 103" - only KSTP total 152 used), DDHQ, Ballotpedia.
+- **Dead ends:** AP article pages time out in WebFetch and return nothing to curl.
+
+### Edits
+- 3 pages: mn, wa ("December 4, 2026 (Wave 125)"), state.html ("December 4, 2026").
+- Verify **0 -> 0** on built pages; state.html 69 -> 54.
+
+2026-12-04 | 3 pages | Wave 125 | Free web (0 Grok). Auto-publish after green tests.
