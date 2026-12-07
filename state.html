@@ -289,7 +289,7 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-crest"><strong id="footer-crest">Elections Hub</strong> · A civic side-project, not affiliated with any government agency.</div>
-    <div class="footer-meta">Last updated: <span id="last-updated">December 4, 2026</span></div>
+    <div class="footer-meta">Last updated: <span id="last-updated">December 7, 2026</span></div>
   </div>
 </footer>
 
@@ -339,7 +339,7 @@ const CAP = {
 const params = new URLSearchParams(window.location.search);
 const abbr = (params.get("state") || "").toUpperCase();
 if (!STATES[abbr]) { window.location.replace("index.html#map"); throw new Error("redirecting home: unknown state " + JSON.stringify(abbr)); }
-const SITE_META = { lastUpdated: "December 4, 2026" };
+const SITE_META = { lastUpdated: "December 7, 2026" };
 
 const STATE = STATES[abbr];
 const FIPS = STATE.f;
@@ -507,21 +507,21 @@ const STATE_RACES = {
       candidates: [
         { name: "Janeese Lewis George", party: "D", winner: true,
           positions: [
-            "Universal child care [Verify — campaign site could not be reached]",
-            "Social housing and housing affordability [Verify — campaign site could not be reached]",
+            "Universal child care (The Washington Post, Jan 15, 2026)",
+            "Publicly owned, mixed-income social housing to bring down rents (The Washington Post, Jan 15, 2026)",
             "Defend home rule: 'Threatening Home Rule because you do not like how residents vote is an attack on democracy itself' (NBC News, June 18, 2026)"
           ],
           differentiators: [
             "Ward 4 councilmember since 2021; attorney; identifies as a democratic socialist (NBC News, June 18, 2026; politics1.com)",
             "Won the primary 54.1% to 35.1% (76,276 to 49,414), a majority in round one (DCBOE certified results report, July 17, 2026)",
-            "Endorsed by Rep. Ilhan Omar, AFL-CIO and SEIU locals, the Sierra Club, Our Revolution DC and former AG Karl Racine; Bowser stayed publicly neutral [Verify]"
+            "Endorsed by the Metropolitan Washington Council AFL-CIO, 32BJ and 1199 SEIU, the Washington Teachers' Union, the Sierra Club, Our Revolution DC, Greater Greater Washington, DC YIMBYs and former AG Karl Racine (Axios, May 13, 2026)"
           ],
           supporters: [
             "Part of a national wave of democratic-socialist municipal wins — a mandate for child care and housing (NBC News, June 18, 2026)",
-            "A broad labor and progressive coalition; led every public poll of the primary [Verify poll citations]"
+            "A broad labor and progressive coalition that also won over urbanist, pro-housing groups (Axios, May 13, 2026)"
           ],
           opponents: [
-            "Business, restaurant and realtor groups lined up behind McDuffie, fearing her agenda for the city's economy [Verify]",
+            "Realtor, builder and business-friendly groups backed McDuffie instead, drawn to his economic-growth and public-safety pitch; a city investigation also threatened her union ties (Axios, May 13, 2026)",
             "Her win drew an explicit federal-takeover threat from the President, raising the stakes of a confrontation with the White House (NBC News, June 18, 2026)"
           ] },
         { name: "Rhonda Hamilton", party: "I", winner: false,
@@ -592,7 +592,7 @@ const STATE_RACES = {
     {
       key: "council-at-large", date: "Nov 3, 2026", type: "past", scope: "Local · District",
       office: "Council At-Large — two seats",
-      note: "✅ RESULT (CERTIFIED DEC 2): Oye Owolewa (D) and Elissa Silverman (I) won the two seats. First choices: Owolewa 160,216 (69.4%), Silverman 48,094 (20.8%), Darrell Green (R) 13,453 (5.8%), Darryl Moch (Statehood Green) 7,722 (3.4%), write-ins 1,362 (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). In the ranked-choice tally Owolewa finished with 140,002 (75.7%) and Silverman with 45,060 (24.3%) (WUSA9 results; FairVote, Nov 17, 2026, citing DCBOE's preliminary tally); DCBOE's certified results page shows both elected after 4 ranked-choice rounds. ⚠ CORRECTION: this card earlier listed three more independents (Joseph Jackson, Nina Taylor, Danielle Urey) from DCBOE's July 15 roster; they do not appear as ballot candidates in DCBOE's results report and have been removed. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Two of the four at-large seats are up: Anita Bonds (D) is retiring, and the seat Kenyan McDuffie (I) vacated to run for mayor was filled in a June 16 special election by former Councilmember Elissa Silverman (I), who now seeks a full term. Under the Home Rule Act no more than two of the four at-large seats may be held by the majority party, so in practice one of the two seats filled each cycle goes to the top non-Democratic finisher [Verify the statutory wording and how ranked-choice tabulation applies to a two-seat race]. Democratic nominee Oye Owolewa, the outgoing shadow representative, won an eight-round ranked-choice primary. On the November ballot, independent Silverman, Republican Darrell Green and Statehood Green Darryl Moch competed for the non-Democratic seat.",
+      note: "✅ RESULT (CERTIFIED DEC 2): Oye Owolewa (D) and Elissa Silverman (I) won the two seats. First choices: Owolewa 160,216 (69.4%), Silverman 48,094 (20.8%), Darrell Green (R) 13,453 (5.8%), Darryl Moch (Statehood Green) 7,722 (3.4%), write-ins 1,362 (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). In the ranked-choice tally Owolewa finished with 140,002 (75.7%) and Silverman with 45,060 (24.3%) (WUSA9 results; FairVote, Nov 17, 2026, citing DCBOE's preliminary tally); DCBOE's certified results page shows both elected after 4 ranked-choice rounds. ⚠ CORRECTION: this card earlier listed three more independents (Joseph Jackson, Nina Taylor, Danielle Urey) from DCBOE's July 15 roster; they do not appear as ballot candidates in DCBOE's results report and have been removed. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Two of the four at-large seats are up: Anita Bonds (D) is retiring, and the seat Kenyan McDuffie (I) vacated to run for mayor was filled in a June 16 special election by former Councilmember Elissa Silverman (I), who now seeks a full term. Under the Home Rule Act a party may nominate only one fewer candidate than the number of at-large seats up — so one when two seats are up — and no more than three at-large members, counting the Chairman, may belong to the same party (D.C. Code § 1-204.01(b)(2) and (d)(3)), so in practice one Democrat and one non-Democrat win each cycle (51st, Oct 19, 2026). Under DCBOE's ranked-choice counting method for these seats, a voter's later rankings move only if the candidate ranked above is eliminated, so ballots ranking Owolewa first were expected never to transfer; the Council considered but dropped a rewrite of the rule this summer (51st, Oct 19, 2026). Democratic nominee Oye Owolewa, the outgoing shadow representative, won an eight-round ranked-choice primary. On the November ballot, independent Silverman, Republican Darrell Green and Statehood Green Darryl Moch competed for the non-Democratic seat.",
       candidates: [
         { name: "Oye Owolewa", party: "D", winner: true,
           positions: ["Affordable housing (Hill Rag, Jan 15, 2026)", "DC statehood advocacy (Hill Rag, Jan 15, 2026)", "Traffic safety (Hill Rag, Jan 15, 2026)"],
@@ -706,7 +706,7 @@ const STATE_RACES = {
     {
       key: "shadow-representative", date: "Nov 3, 2026", type: "past", scope: "Federal · At-Large",
       office: "U.S. Representative (Shadow) — District of Columbia (OPEN SEAT)",
-      note: "✅ RESULT (CERTIFIED DEC 2): Franklin Garcia (D) won, 206,039 votes (93.1%) to 12,928 for Ciprian Ivanof (R), with 2,393 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). ⚠ CORRECTION: this card earlier said Garcia was the only name on the November ballot; DCBOE's results report lists Republican Ciprian Ivanof as well. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Incumbent Oye Owolewa (D) announced on Aug 22, 2025 that he would not seek reelection and instead ran for Council at-large [Verify — WTOP, seen in a search summary]. Franklin Garcia (D), who held the post from 2015 to 2021, won the primary with 97.9% (DCBOE roster).",
+      note: "✅ RESULT (CERTIFIED DEC 2): Franklin Garcia (D) won, 206,039 votes (93.1%) to 12,928 for Ciprian Ivanof (R), with 2,393 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). ⚠ CORRECTION: this card earlier said Garcia was the only name on the November ballot; DCBOE's results report lists Republican Ciprian Ivanof as well. The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Incumbent Oye Owolewa (D) announced on Aug 22, 2025 that he would not seek reelection (WTOP, Aug 23, 2025), and instead ran for Council at-large (see the at-large card; DCBOE roster). Franklin Garcia (D), who held the post from 2015 to 2021, won the primary with 97.9% (DCBOE roster).",
       candidates: [
         { name: "Franklin Garcia", party: "D", winner: true,
           positions: ["DC statehood advocacy [Verify 2026 platform]"],
@@ -729,33 +729,33 @@ const STATE_RACES = {
       office: "State Board of Education — Ward 3",
       note: "✅ RESULT (CERTIFIED DEC 2): incumbent Eric Goulet held the seat, 12,692 votes (49.9%) to 12,456 (49.0%) for Aaron Wesolowski, a 236-vote margin, with 286 write-ins (DCBOE certified results report, Dec 2, 2026; same totals as the Nov 20 pre-certified report). DCBOE's certified results page lists this seat as a regular two-candidate contest, not a ranked-choice tabulation, with Goulet first. Wesolowski outraised Goulet and was endorsed by the Washington Teachers' Union (51st, Nov 5, 2026). Nonpartisan seat; both candidates were on the ballot.",
       candidates: [
-        { name: "Aaron Wesolowski", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
-        { name: "Eric Goulet", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] }
+        { name: "Aaron Wesolowski", party: "NP", winner: false, positions: ["Wrote a widely debated op-ed against Alice Deal Middle School's practice of assigning novel excerpts instead of full books (51st, Oct 19, 2026)"], differentiators: ["Healthcare policy worker active on Deal's local school advisory team; backed by the Washington Teachers' Union and outraised Goulet, largely through city matching funds (51st, Oct 19, 2026)"], supporters: [], opponents: [] },
+        { name: "Eric Goulet", party: "NP", winner: true, positions: ["One of the most outspoken tough-on-crime voices in local DC politics; the teachers' union opposed him over his friendliness toward charter schools (51st, Oct 19, 2026)"], differentiators: ["Incumbent, elected in 2022 after narrowly losing that year's Ward 3 Council race; a longtime aide to former Mayor and Councilmember Vince Gray (51st, Oct 19, 2026)"], supporters: [], opponents: [] }
       ]
     },
     {
       key: "sboe-ward-5", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 5",
       office: "State Board of Education — Ward 5",
-      note: "✅ RESULT (CERTIFIED DEC 2): Lynn Jennings won, 21,528 votes (76.4%) to 6,343 for Jon Alfuth, with 299 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat. Jon Alfuth and Lynn Jennings qualified (DCBOE roster, July 15, 2026) [Verify incumbent status].",
+      note: "✅ RESULT (CERTIFIED DEC 2): Lynn Jennings won, 21,528 votes (76.4%) to 6,343 for Jon Alfuth, with 299 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat. Jon Alfuth and Lynn Jennings qualified (DCBOE roster, July 15, 2026). OPEN SEAT: one-term incumbent Robert Henderson stepped down (51st, Oct 19, 2026).",
       candidates: [
-        { name: "Jon Alfuth", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
-        { name: "Lynn Jennings", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] }
+        { name: "Jon Alfuth", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Former high school teacher who works on state policy for the education nonprofit KnowledgeWorks; backed by several former SBOE student representatives and community leaders (51st, Oct 19, 2026)"], supporters: [], opponents: [] },
+        { name: "Lynn Jennings", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Former college professor who works on chronic absenteeism for EdTrust; endorsed by the teachers' union, outgoing member Robert Henderson and Ward 5 Councilmember Zachary Parker (51st, Oct 19, 2026)"], supporters: [], opponents: [] }
       ]
     },
     {
       key: "sboe-ward-6", date: "Nov 3, 2026", type: "past", scope: "Local · Ward 6",
       office: "State Board of Education — Ward 6",
-      note: "✅ RESULT (CERTIFIED DEC 2): Amber A. Williams won with a majority of first choices, 16,588 votes (57.2%), to 8,295 (28.6%) for Joshua Wiley and 3,699 for David Parker, with 441 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat. David Parker, Joshua Wiley and Amber A. Williams qualified (DCBOE roster, July 15, 2026) [Verify incumbent status].",
+      note: "✅ RESULT (CERTIFIED DEC 2): Amber A. Williams won with a majority of first choices, 16,588 votes (57.2%), to 8,295 (28.6%) for Joshua Wiley and 3,699 for David Parker, with 441 write-ins (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Nonpartisan seat. David Parker, Joshua Wiley and Amber A. Williams qualified (DCBOE roster, July 15, 2026). OPEN SEAT: one-term incumbent Brandon Best stepped down (51st, Oct 19, 2026).",
       candidates: [
-        { name: "David Parker", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
-        { name: "Joshua Wiley", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] },
-        { name: "Amber A. Williams", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Nonpartisan office (DCBOE roster)"], supporters: [], opponents: [] }
+        { name: "David Parker", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["A grandparent in the ward running a bare-bones campaign with no website (51st, Oct 19, 2026)"], supporters: [], opponents: [] },
+        { name: "Joshua Wiley", party: "NP", winner: false, positions: ["[Verify] platform not yet read"], differentiators: ["Former assistant principal and teacher in DC schools who lost to Best in 2022; backed by the teachers' union and led the field in fundraising (51st, Oct 19, 2026)"], supporters: [], opponents: [] },
+        { name: "Amber A. Williams", party: "NP", winner: true, positions: ["[Verify] platform not yet read"], differentiators: ["Has taught outside DC and worked for the U.S. Department of Education (51st, Oct 19, 2026)"], supporters: [], opponents: [] }
       ]
     },
     {
       key: "initiative-86", date: "Nov 3, 2026", type: "past", scope: "Ballot Measure · District",
       office: "Initiative Measure No. 86 — Prohibiting Force-Feeding of Birds Act (foie gras ban) (APPROVED)",
-      note: "✅ RESULT (CERTIFIED DEC 2): APPROVED, 149,220 yes (73.2%) to 54,637 no (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The ban on producing and selling foie gras is set to take effect July 1, 2027, subject to Council funding and any legal challenge (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Would ban force-feeding birds to enlarge their livers and prohibit the commercial sale, distribution and importation of foie gras and similar products in DC, with fines of $1,000 to $5,000 per violation and license suspension for repeat offenders; effective July 1, 2027 if approved. DCBOE verified 31,726 valid signatures on Aug 5, 2026 against a 23,940 requirement [Verify — WTOP, Washingtonian and WJLA reports seen in search summaries; the measure is named on DCBOE's news page]. Backed by Pro-Animal DC; restaurant opposition has been reported [Verify organized opposition committee]. ⚠ The rent-freeze measure, Initiative 88, did NOT qualify — a landlord-industry lawsuit blocked signature gathering and it missed the deadline [Verify].",
+      note: "✅ RESULT (CERTIFIED DEC 2): APPROVED, 149,220 yes (73.2%) to 54,637 no (DCBOE certified results report, Dec 2, 2026; totals unchanged from the Nov 20 pre-certified report). The ban on producing and selling foie gras is set to take effect July 1, 2027, subject to Council funding and any legal challenge (51st, Nov 5, 2026). The Board of Elections certified the results on Dec 2, 2026 (DCBOE certified results page). Pre-election background: Would ban force-feeding birds to enlarge their livers and prohibit the commercial sale, distribution and importation of foie gras and similar products in DC, with fines of $1,000 to $5,000 per violation and license suspension for repeat offenders; effective July 1, 2027 if approved. DCBOE verified 31,726 valid signatures against a 23,940 requirement (DCBOE Executive Director's report on Initiative 86, Aug 5, 2026), and the Board accepted the petition unanimously (DCBOE August 2026 board meeting minutes). Backed by Pro-Animal DC, with Adam Eidinger among local organizers and the Oregon-based Pro-Animal Future providing most of the funding; restaurant-industry insiders grumbled but there was no real organized opposition campaign (51st, Oct 19, 2026). ⚠ The rent-freeze measure, Initiative 88, did NOT make the 2026 ballot; its backers are working toward 2028 (51st, Oct 19, 2026).",
       candidates: []
     },
 

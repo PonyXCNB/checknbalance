@@ -1750,3 +1750,21 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html 69 -> 54.
 
 2026-12-04 | 3 pages | Wave 125 | Free web (0 Grok). Auto-publish after green tests.
+
+## 2026-12-07 - Wave 126 (Monday daily, results week 6)
+
+### Research (free web; Grok 0)
+- **Official results:** LA SoS results feed (voterportal.sos.la.gov JSON blobs 20261103/*, ResultsOfficial=1; promulgation Nov 19 per SoS Quick Facts PDF). HI Office of Elections FINAL statewide summary (Nov 10). AK Division of Elections Summary Report OFFICIAL (Nov 23) + RCV-USRep.pdf. ME SoS release Nov 23 + Maine Morning Star Nov 23 totals.
+- **LA runoffs (Dec 12):** nola.com Nov 27 (LA-5) and Nov 28 (early voting); Louisiana First via Yahoo Dec 4 (endorsements); KALB Dec 4; Shreveport Times Dec 4; WBRZ Dec 1 and Dec 6 (early-vote party split).
+- **MN-1:** MinnPost Dec 4, Edit USA Dec 4, KTTC Dec 3, Mankato Free Press Dec 3 - board Tue Dec 8 2 p.m.; no change to card (challenge splits differ by outlet: 96/49/7 vs 93/50/8 - not carded).
+- **CA:** SoS key dates page - counties certified by Dec 3, SoS certifies Dec 11. Nothing citable statewide yet.
+- **DC:** D.C. Code § 1-204.01 (code.dccouncil.gov); WTOP Aug 23, 2025; DCBOE I-86 Exec Director report (Aug 5, 2026) + August minutes; 51st Oct 19, 2026 voter guide; WaPo Jan 15, 2026; Axios May 13, 2026.
+- **Aggregators seen, NOT used:** ladf.us (matched SoS exactly - SoS feed used), nhelectionresults.org, electoralmeridian, callthemap, watch.vote, exa.ai, election.org, firststatelens, vugol.me.
+- **Dead ends:** NH SoS 403 to curl; DE results PowerBI-only; WV SoS results URL 404; Ballotpedia 403 to WebFetch.
+
+### Edits
+- 5 pages: ak, hi, la, me ("December 7, 2026 (Wave 126)"), state.html ("December 7, 2026").
+- 30 result cards relabeled official/final/certified (LA 18, HI 4, ME 4, AK 4); corrections HI-1, HI-2, LA-6 first-round counts, LA PSC D5.
+- Verify **0 -> 0** on built pages; state.html (DC) 54 -> 40.
+
+2026-12-07 | 5 pages | Wave 126 | Free web (0 Grok). Auto-publish after green tests.
