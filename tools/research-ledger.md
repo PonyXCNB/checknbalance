@@ -1768,3 +1768,9 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html (DC) 54 -> 40.
 
 2026-12-07 | 5 pages | Wave 126 | Free web (0 Grok). Auto-publish after green tests.
+
+### Wave 127 (Dec 8, 2026) research (free web; Grok 0)
+- **UT official canvass:** vote.utah.gov State Board of Canvassers certification PDF (Nov 23, 2026); ltgovernor.utah.gov "2026 General Election Canvass" post (Nov 23).
+- **VT:** sos.vermont.gov results page (lists official 2026 canvass report; PDF URL not extracted); WCAX Nov 10 (certified Nov 10, turnout 311,510). Aggregators seen, NOT used: wcax.com results widget, electoralmeridian.org.
+
+2026-12-08 | ut.html | Wave 127 | Free web (0 Grok). Auto-publish after green tests.
