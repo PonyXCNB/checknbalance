@@ -1774,3 +1774,5 @@ Ryan batch before push of `580d374`. Local only.
 - **VT:** sos.vermont.gov results page (lists official 2026 canvass report; PDF URL not extracted); WCAX Nov 10 (certified Nov 10, turnout 311,510). Aggregators seen, NOT used: wcax.com results widget, electoralmeridian.org.
 
 2026-12-08 | ut.html | Wave 127 | Free web (0 Grok). Auto-publish after green tests.
+
+2026-12-10 | mn.html, vt.html | Wave 128 | Free web (0 Grok). MN-1 certified Dec 8 (MPR/KTTC/MinnPost); VT official canvass PDF (SoS). Auto-publish after green tests.
