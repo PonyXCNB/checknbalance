@@ -338,7 +338,7 @@ const NOTES_TABLES = `// Office-level notes for the jurisdictions this page stil
 // until a refresh reads the primary source. Written by tools/apply-state-page-fixes.js.
 const HOUSE_NOTES = {
   TX: "Texas adopted a new congressional map in August 2025, which the U.S. Supreme Court allowed for 2026 in December 2025 — your district number may have changed since 2024; confirm it with the Secretary of State [Verify].",
-  CA: "California is using the Proposition 50 map approved by voters in November 2025 for the 2026–2030 elections — district lines changed; confirm your district with the Secretary of State [Verify].",
+  CA: "California used the legislatively drawn congressional map approved by voters as Proposition 50 (Nov 4, 2025) for its 2026 elections and will keep it through 2030; the new districts take effect at noon on Jan 3, 2027, so your district number may have changed — confirm it with the Secretary of State (California Secretary of State, California Redistricting page).",
   MO: "Missouri enacted a new congressional map in 2025; a referendum challenge was before the Missouri Supreme Court in early September 2026 — confirm your district with the Secretary of State [Verify].",
 };
 const LEG_NOTES = {};

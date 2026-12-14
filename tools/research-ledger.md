@@ -1776,3 +1776,22 @@ Ryan batch before push of `580d374`. Local only.
 2026-12-08 | ut.html | Wave 127 | Free web (0 Grok). Auto-publish after green tests.
 
 2026-12-10 | mn.html, vt.html | Wave 128 | Free web (0 Grok). MN-1 certified Dec 8 (MPR/KTTC/MinnPost); VT official canvass PDF (SoS). Auto-publish after green tests.
+
+## 2026-12-14 - Wave 129 (Monday daily, results week 7)
+
+### Research (free web; Grok 0)
+- **LA runoffs Dec 12:** LA SoS results feed (voterportal.sos.la.gov blob 20261212, complete unofficial, ResultsOfficial 0); nola.com Dec 12 (two stories); KTBS Dec 12.
+- **CA:** SoS release PR26-148 (Dec 11) + Statement of Vote summary PDF; SoS California Redistricting page (Prop 50 map); KCRA.
+- **TX:** SoS official canvass report / Governor's Statement of Canvass (Dec 4). **WY:** SoS Statewide Candidates Official Summary PDF; Wyoming Public Media Nov 10. **MT:** SoS 2026 statewide canvass PDF; Montana Free Press Dec 3.
+- **FL:** Division of Elections official results file (floridaelectionwatch.gov Downloads); News Service of Florida Nov 17. **GA:** SoS results API (isOfficialResults true); Capitol Beat Nov 20.
+- **NC:** NCSBE State Composite Abstract Report-Contest PDF (2026-11-24/Canvass, S3); ENR results_0.txt and results_65.txt (New Hanover) matched; NCSBE releases Nov 22, Nov 24, Dec 8, Dec 10.
+- **MN-1:** MPR, KTTC, MinnPost, FOX9 (search) - no court contest reported; not carded.
+- **Aggregators seen, NOT used:** ladf.us, KALB/DDHQ widgets, electoralmeridian, exa.ai, NBC results pages, DINA / NC Political News (HD-62/DA21).
+- **Dead ends:** MI mielections.us unable to connect (box and PC); NH SoS 403; DE PowerBI-only; WV results URL 404; AP article fetch timed out.
+
+### Edits
+- 8 pages: la, tx, wy, mt, fl, ga, nc ("December 14, 2026 (Wave 129)"), state.html ("December 14, 2026"); tools/apply-state-page-fixes.js CA HOUSE_NOTES mirrored.
+- 141 cards relabeled certified/official (TX 46, FL 34, GA 25, NC 21, WY 5, MT 5, state.html 3 + LA runoff cards 2 new unofficial).
+- Verify **0 -> 0** on built pages; state.html 40 -> 39. "RESULT (UNOFFICIAL" 573 -> 436.
+
+2026-12-14 | 8 pages | Wave 129 | Free web (0 Grok). Auto-publish after green tests.

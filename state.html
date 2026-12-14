@@ -289,7 +289,7 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-crest"><strong id="footer-crest">Elections Hub</strong> · A civic side-project, not affiliated with any government agency.</div>
-    <div class="footer-meta">Last updated: <span id="last-updated">December 7, 2026</span></div>
+    <div class="footer-meta">Last updated: <span id="last-updated">December 14, 2026</span></div>
   </div>
 </footer>
 
@@ -339,7 +339,7 @@ const CAP = {
 const params = new URLSearchParams(window.location.search);
 const abbr = (params.get("state") || "").toUpperCase();
 if (!STATES[abbr]) { window.location.replace("index.html#map"); throw new Error("redirecting home: unknown state " + JSON.stringify(abbr)); }
-const SITE_META = { lastUpdated: "December 7, 2026" };
+const SITE_META = { lastUpdated: "December 14, 2026" };
 
 const STATE = STATES[abbr];
 const FIPS = STATE.f;
@@ -400,7 +400,7 @@ const SEN_SPECIAL = {
 };
 // Senate races with verified open-seat / battleground notes
 const SEN_NOTES = {
-  TX: "Open seat — Sen. John Cornyn lost the Republican primary (Cook Political Report, Aug 20, 2026). ✅ RESULT (UNOFFICIAL): James Talarico (D) defeated Attorney General Ken Paxton (R), per the Associated Press race call (AP, Nov 3-4, 2026; Texas Tribune).",
+  TX: "Open seat — Sen. John Cornyn lost the Republican primary (Cook Political Report, Aug 20, 2026). ✅ RESULT (CERTIFIED DEC 4): James Talarico (D) defeated Attorney General Ken Paxton (R), 5,469,631 votes (55.08%) to 4,264,317 (42.94%) (Texas Secretary of State official canvass; Statement of Canvass signed by the Governor Dec 4, 2026); the Associated Press called the race Nov 3-4 (AP; Texas Tribune).",
   AK: "✅ RESULT (CERTIFIED NOV 23): Former Rep. Mary Peltola (D) defeated Sen. Dan Sullivan (R), per the Associated Press race call on Nov 17, 2026; she cleared 50% of first-choice votes, so no ranked-choice tabulation was needed. The Division of Elections certified the results on Nov 23 and Sullivan conceded Nov 24 (Alaska Beacon, Nov 24, 2026).",
   KY: "Open seat — Mitch McConnell (R) is retiring.",
   IL: "Open seat — Dick Durbin (D) is retiring.",
@@ -415,8 +415,8 @@ const SEN_NOTES = {
 const GOV_2026 = new Set(["AL","AK","AZ","AR","CA","CO","CT","FL","GA","HI","ID","IL","IA","KS","ME","MD","MA","MI","MN","NE","NV","NH","NM","NY","OH","OK","OR","PA","RI","SC","SD","TN","TX","VT","WI","WY"]);
 // Governor races with verified open-seat notes (term limits / announced retirements)
 const GOV_NOTES = {
-  CA: "Open seat — Gavin Newsom (D) is term-limited. ✅ RESULT (UNOFFICIAL): Xavier Becerra (D) defeated Steve Hilton (R), who acknowledged his loss on election night; the two had emerged from the June top-two primary (BBC News, Nov 4, 2026). California results stay unofficial until the Secretary of State certifies them.",
-  TX: "✅ RESULT (UNOFFICIAL): Gina Hinojosa (D) defeated Gov. Greg Abbott (R), who was seeking a fourth term, per the Associated Press race call (AP, Nov 3-4, 2026; NPR).",
+  CA: "Open seat — Gavin Newsom (D) is term-limited. ✅ RESULT (CERTIFIED DEC 11): Xavier Becerra (D) defeated Steve Hilton (R), 8,746,867 votes (65.7%) to 4,574,419 (34.3%), a 4,172,448-vote margin (California Secretary of State, Statement of Vote, Nov 3, 2026 general election, certified Dec 11, 2026). Hilton acknowledged his loss on election night; the two had emerged from the June top-two primary (BBC News, Nov 4, 2026). Statewide turnout was 58.15% of registered voters, 13,532,557 ballots (Secretary of State release, Dec 11, 2026).",
+  TX: "✅ RESULT (CERTIFIED DEC 4): Gina Hinojosa (D) defeated Gov. Greg Abbott (R), who was seeking a fourth term, 5,253,023 votes (52.81%) to 4,540,462 (45.65%) (Texas Secretary of State official canvass; Statement of Canvass signed by the Governor Dec 4, 2026); the Associated Press called the race Nov 3-4 (AP; NPR).",
   CO: "Open seat — Jared Polis (D) is term-limited.",
   KS: "Open seat — Laura Kelly (D) is term-limited.",
   ME: "Open seat — Janet Mills (D) is term-limited.",
@@ -865,7 +865,7 @@ function coveredKeys(abbr) {
 // until a refresh reads the primary source. Written by tools/apply-state-page-fixes.js.
 const HOUSE_NOTES = {
   TX: "Texas adopted a new congressional map in August 2025, which the U.S. Supreme Court allowed for 2026 in December 2025 — your district number may have changed since 2024; confirm it with the Secretary of State [Verify].",
-  CA: "California is using the Proposition 50 map approved by voters in November 2025 for the 2026–2030 elections — district lines changed; confirm your district with the Secretary of State [Verify].",
+  CA: "California used the legislatively drawn congressional map approved by voters as Proposition 50 (Nov 4, 2025) for its 2026 elections and will keep it through 2030; the new districts take effect at noon on Jan 3, 2027, so your district number may have changed — confirm it with the Secretary of State (California Secretary of State, California Redistricting page).",
   MO: "Missouri enacted a new congressional map in 2025; a referendum challenge was before the Missouri Supreme Court in early September 2026 — confirm your district with the Secretary of State [Verify].",
 };
 const LEG_NOTES = {};
