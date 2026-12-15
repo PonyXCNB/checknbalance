@@ -1795,3 +1795,22 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html 40 -> 39. "RESULT (UNOFFICIAL" 573 -> 436.
 
 2026-12-14 | 8 pages | Wave 129 | Free web (0 Grok). Auto-publish after green tests.
+## 2026-12-15 - Wave 130 (Tuesday daily, results week 7)
+
+### Research (free web; Grok 0)
+- **IL:** ISBE Election Vote Totals (elections.il.gov, 2026 GENERAL ELECTION, Federal/Statewide) + ISBE press releases list (Dec 4 certification); WSPY News Dec 4.
+- **NY:** NYSBOE certified workbook (Dec 9) via Internet Archive copy (elections.ny.gov Cloudflare-blocked); NYSBOE Dec 9 Board of Canvassers agenda; City & State Dec 14 (certified Dec 9). NPR results page seen as cross-check only (NOT cited).
+- **OH:** SoS amended canvass of votes (certified Dec 6) via Internet Archive copy; People's Defender Dec 10 (SoS release), WHIO Dec 5. Ohio Citizen's Audit seen (NOT cited).
+- **UT-1:** Salt Lake County Final Official Election Results PDF (electionresults.utah.gov).
+- **LA:** SoS feed 20261212 still ResultsOfficial 0.
+- **PA:** pa.gov release (certified Dec 8); electionreturns.pa.gov API gives Governor only - House not found.
+- **Aggregators seen, NOT used:** exa.ai, NPR results, ohiocitizensaudit.org, electionindex.org, election-data.com, movement.vote, uselectionatlas.
+- **Dead ends:** MI mielections.us no connection; alabamavotes.gov no connection; azsos.gov / ohiosos.gov / elections.ny.gov 403 to curl (archive copies used for NY/OH); NH/DE/WV unchanged.
+
+### Edits
+- 4 pages: il, ny, oh, ut ("December 15, 2026 (Wave 130)").
+- 73 cards relabeled certified (IL 23, NY 29, OH 21) + 3 OH races carded for the first time (AG Kulewicz, Supreme Court Zayas and Brunner) + UT-1 official county totals.
+- Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 436 -> 363.
+- Found 45 Nov 3 races on 16 pages still type "upcoming" with no result (listed in CLAUDE.md Wave 130).
+
+2026-12-15 | 4 pages | Wave 130 | Free web (0 Grok). Auto-publish after green tests.
