@@ -1814,3 +1814,22 @@ Ryan batch before push of `580d374`. Local only.
 - Found 45 Nov 3 races on 16 pages still type "upcoming" with no result (listed in CLAUDE.md Wave 130).
 
 2026-12-15 | 4 pages | Wave 130 | Free web (0 Grok). Auto-publish after green tests.
+## 2026-12-16 - Wave 131 (Wednesday daily, results week 7)
+
+### Research (free web; Grok 0)
+- **NE:** Board of State Canvassers Official Report PDF (sos.nebraska.gov 2026_General_Canvass_Book.pdf) - all statewide, House, SBOE, Regents, WC Court retention, Amendment 1 (LR19CA).
+- **IA:** SoS Canvass Summary PDF (canvass Nov 24; WebFetch partial - Senate, IA-1..4, Gov, SoS, Auditor captured; AG/Treasurer/Ag NOT captured); SoS Winner List PDF; SoS release Nov 24 (Gov certified by Legislature Jan 12); Ballotpedia Iowa Amendment 1 (search excerpt).
+- **SD:** State Canvass and Certificate PDF (filed Nov 10; scanned, read visually); Ballotpedia SD 2026 ballot measures; SDPB Nov 4.
+- **NM:** SoS release Nov 24 (State Canvassing Board certification); Ballotpedia NM 2026 ballot measures; poliwave (cross-check only, NOT cited); Ballotpedia NM Supreme Court / intermediate appellate elections (search excerpts).
+- **NV:** Ballotpedia Question 6 / Question 7 (certified); Ballotpedia NV Supreme Court elections (search excerpt); silverstateelection.nv.gov.
+- **WV:** Ballotpedia citizenship amendment page (unofficial, Dec 8).
+- **LA:** SoS ElectionDates feed - election 345 (Dec 12) ResultsOfficial 0.
+- **Aggregators seen, NOT used:** exa.ai, election.org, DDHQ, NPR, akashic, spectrumvote, usgovexplained (cross-check only), midtermwatch, drugpolicywatch, Nevada Independent results page (stale snapshot).
+- **Dead ends:** sos.iowa.gov PDFs 403 to curl (box + PC); archive.org CDX timeout; MI mielections.us / alabamavotes.gov no connection; azsos.gov 403; silverstateelection.nv.gov/_xml/USandNV.xml 404; ballotpedia.org 403 to WebFetch.
+
+### Edits
+- 6 pages: ia, ne, nm, nv, sd, wv ("December 16, 2026 (Wave 131)").
+- 29 cards relabeled official/certified (NE 14, IA 7 incl. Gov "state canvass", SD 8) + 20 stale Nov 3 cards carded with results (NE 4, IA 2, SD 2, NM 7, NV 4, WV 1).
+- Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 363 -> 335. Stale upcoming 45 -> 25.
+
+2026-12-16 | 6 pages | Wave 131 | Free web (0 Grok). Auto-publish after green tests.

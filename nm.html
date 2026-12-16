@@ -714,7 +714,7 @@
       <strong>NM Elections Hub</strong> · A civic side-project, not affiliated with any government agency.
     </div>
     <div class="footer-meta" id="sources">
-      Last updated: <span id="last-updated">November 10, 2026 (Wave 114)</span><br>
+      Last updated: <span id="last-updated">December 16, 2026 (Wave 131)</span><br>
       Sources: New Mexico Secretary of State certified candidate portal and final primary canvass, NM Legislative Council Service amendment analyzes, U.S. Census Bureau congressional-district relationship files and the 119th CD Summary File, FEC, U.S. House Clerk member roster, Sabato's Crystal Ball, Cook Political Report, Inside Elections, Albuquerque Journal, Source New Mexico, NM Political Report, KOB, KOAT, AP.
     </div>
   </div>
@@ -1147,12 +1147,12 @@ const STATEWIDE = [
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Judicial · Statewide",
     office: "Court of Appeals — Position 1 (unopposed)",
-    note: "New Mexico fills judicial vacancies by gubernatorial appointment, then requires the appointee to stand in a PARTISAN election, after which they face nonpartisan retention votes. Kristopher \"Kris\" Houghton was appointed by Gov. Lujan Grisham and took office in September 2025; his term expires in 2026, so he must face voters now. He won the Democratic primary with 100% and NO Republican filed — he appears on the certified list unopposed. Judicial conduct rules sharply limit what candidates may say about issues, so the absence of a policy platform here is by design, not a research gap.",
+    note: "✅ RESULT (CERTIFIED NOV 24): Kristopher Houghton (D), unopposed, was elected to Court of Appeals Position 1 (State Canvassing Board certified Nov 24, 2026; Ballotpedia, New Mexico intermediate appellate court elections, 2026). Pre-election background: New Mexico fills judicial vacancies by gubernatorial appointment, then requires the appointee to stand in a PARTISAN election, after which they face nonpartisan retention votes. Kristopher \"Kris\" Houghton was appointed by Gov. Lujan Grisham and took office in September 2025; his term expires in 2026, so he must face voters now. He won the Democratic primary with 100% and NO Republican filed — he appears on the certified list unopposed. Judicial conduct rules sharply limit what candidates may say about issues, so the absence of a policy platform here is by design, not a research gap.",
     candidates: [
-      { name: "Kristopher \"Kris\" Houghton (appointed incumbent)", party: "D", winner: false,
+      { name: "Kristopher \"Kris\" Houghton (appointed incumbent)", party: "D", winner: true,
         positions: [
           "New Mexico's judicial conduct canons sharply limit what judicial candidates may say about issues; he has no policy platform by design — absence confirmed Wave 59, not a research gap"
         ],
@@ -1173,17 +1173,17 @@ const STATEWIDE = [
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Judicial · Statewide · Retention",
     office: "Judicial Retention — Supreme Court and Court of Appeals",
-    note: "Retention is a yes-or-no vote with no opponent, and New Mexico sets an unusually high bar: 57% approval is required to stay on the bench (N.M. Const. art. VI §33). ✅ SoS certified candidate portal (eid=2917) lists ALL THREE statewide appellate retentions as Qualified: Supreme Court Justices Shannon Bacon and David K. Thomson, and Court of Appeals Judge J. Miles Hanisee (filed June 25, 2026). Justices Vargas (2028), Vigil (2030) and Zamora (2032) are NOT on this ballot. The Judicial Performance Evaluation Commission publishes Retain / Do Not Retain / No Opinion evaluations about 45 days before the general (~mid-September) — watch nmjpec.org; recommendations are guidance, not ballot text.",
+    note: "✅ RESULT (CERTIFIED NOV 24): Both justices were RETAINED: Shannon Bacon 397,732 Yes (68.44%) to 183,418 No; David K. Thomson 400,874 Yes (68.65%) to 183,099 No (Ballotpedia, New Mexico Supreme Court elections, 2026; State Canvassing Board certified Nov 24, 2026). Pre-election background: Retention is a yes-or-no vote with no opponent, and New Mexico sets an unusually high bar: 57% approval is required to stay on the bench (N.M. Const. art. VI §33). ✅ SoS certified candidate portal (eid=2917) lists ALL THREE statewide appellate retentions as Qualified: Supreme Court Justices Shannon Bacon and David K. Thomson, and Court of Appeals Judge J. Miles Hanisee (filed June 25, 2026). Justices Vargas (2028), Vigil (2030) and Zamora (2032) are NOT on this ballot. The Judicial Performance Evaluation Commission publishes Retain / Do Not Retain / No Opinion evaluations about 45 days before the general (~mid-September) — watch nmjpec.org; recommendations are guidance, not ballot text.",
     candidates: [
-      { name: "Justice C. Shannon Bacon — retain?", party: "I", winner: false,
+      { name: "Justice C. Shannon Bacon — retain?", party: "I", winner: true,
         positions: ["Retention candidates do not campaign and publish no platform — absence confirmed Wave 59, not a research gap"],
         differentiators: ["A yes-or-no retention vote on the New Mexico Supreme Court", "Requires 57% approval to be retained — a higher bar than most states", "Term expires Dec 31, 2026"],
         supporters: ["(structural; retention judges do not campaign) The Judicial Performance Evaluation Commission publishes independent evaluations before the election, giving voters a nonpartisan basis for the decision"],
         opponents: ["(structural) Retention elections give voters little public information, and JPEC's evaluation is not published until mid-September"] },
-      { name: "Justice David K. Thomson — retain?", party: "I", winner: false,
+      { name: "Justice David K. Thomson — retain?", party: "I", winner: true,
         positions: ["Retention candidates do not campaign and publish no platform — absence confirmed Wave 59, not a research gap"],
         differentiators: ["A yes-or-no retention vote on the New Mexico Supreme Court", "Requires 57% approval to be retained", "Term expires Dec 31, 2026"],
         supporters: ["(structural; retention judges do not campaign) The Judicial Performance Evaluation Commission publishes independent evaluations before the election, giving voters a nonpartisan basis for the decision"],
@@ -1192,42 +1192,42 @@ const STATEWIDE = [
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Ballot Measure · Statewide",
-    office: "Constitutional Amendment 1 — Pocket veto",
-    note: "Referred by the Legislature (HJR 2, 2025). Official ballot title: \"PROPOSING AN AMENDMENT TO ARTICLE 4, SECTION 22… TO REQUIRE THE GOVERNOR TO PROVIDE VETO MESSAGES ON ALL BILLS VETOED IN WHOLE OR IN PART AND TO PROVIDE THAT ALL BILLS PASSED BY THE LEGISLATURE AND NOT ACTED ON BY THE GOVERNOR WILL BECOME LAW.\" Context: from 2014 through 2026, New Mexico governors pocket vetoed 166 bills and vetoed 180. Needs a simple majority. SUPPORTERS say it brings transparency about why bills die and rebalances power between the branches. OPPONENTS say it is unnecessary because the Legislature can already force a veto message by presenting bills earlier, that 20 days to write explanations for every veto could be burdensome, and that \"substantive explanation\" is undefined and invites litigation. (Arguments as published by the Legislative Council Service.)",
+    office: "Constitutional Amendment 1 — Pocket veto (APPROVED)",
+    note: "✅ RESULT (CERTIFIED NOV 24): APPROVED, 497,988 Yes (75.08%) to 165,293 No (24.92%) (New Mexico State Canvassing Board certified the results Nov 24, 2026, per the Secretary of State's release that day; certified totals from Ballotpedia, New Mexico 2026 ballot measures). Bills the governor neither signs nor vetoes in time now become law, ending the pocket veto. Pre-election background: Referred by the Legislature (HJR 2, 2025). Official ballot title: \"PROPOSING AN AMENDMENT TO ARTICLE 4, SECTION 22… TO REQUIRE THE GOVERNOR TO PROVIDE VETO MESSAGES ON ALL BILLS VETOED IN WHOLE OR IN PART AND TO PROVIDE THAT ALL BILLS PASSED BY THE LEGISLATURE AND NOT ACTED ON BY THE GOVERNOR WILL BECOME LAW.\" Context: from 2014 through 2026, New Mexico governors pocket vetoed 166 bills and vetoed 180. Needs a simple majority. SUPPORTERS say it brings transparency about why bills die and rebalances power between the branches. OPPONENTS say it is unnecessary because the Legislature can already force a veto message by presenting bills earlier, that 20 days to write explanations for every veto could be burdensome, and that \"substantive explanation\" is undefined and invites litigation. (Arguments as published by the Legislative Council Service.)",
     candidates: []
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Ballot Measure · Statewide",
-    office: "Constitutional Amendment 2 — School elections",
-    note: "Referred by the Legislature (SJR 1, 2026). Official ballot title: \"PROPOSING TO AMEND ARTICLE 7, SECTION 1… TO REMOVE THE REQUIREMENT THAT SCHOOL ELECTIONS BE SEPARATE FROM PARTISAN ELECTIONS.\" Context: the separation dates to the 1910 constitutional convention, when women could vote only in school elections. Needs a simple majority. SUPPORTERS say districts would avoid $125,000–$250,000 special mail elections, turnout would rise, and access to the public school capital outlay system may improve. OPPONENTS cite ballot length and voter fatigue, and warn it risks politicizing school elections that voters chose to separate in 2008. (Arguments as published by the Legislative Council Service.)",
+    office: "Constitutional Amendment 2 — School elections (APPROVED)",
+    note: "✅ RESULT (CERTIFIED NOV 24): APPROVED, 426,932 Yes (64.82%) to 231,712 No (35.18%) (New Mexico State Canvassing Board certified the results Nov 24, 2026, per the Secretary of State's release that day; certified totals from Ballotpedia, New Mexico 2026 ballot measures). The requirement that school elections be held separately from partisan elections is repealed. Pre-election background: Referred by the Legislature (SJR 1, 2026). Official ballot title: \"PROPOSING TO AMEND ARTICLE 7, SECTION 1… TO REMOVE THE REQUIREMENT THAT SCHOOL ELECTIONS BE SEPARATE FROM PARTISAN ELECTIONS.\" Context: the separation dates to the 1910 constitutional convention, when women could vote only in school elections. Needs a simple majority. SUPPORTERS say districts would avoid $125,000–$250,000 special mail elections, turnout would rise, and access to the public school capital outlay system may improve. OPPONENTS cite ballot length and voter fatigue, and warn it risks politicizing school elections that voters chose to separate in 2008. (Arguments as published by the Legislative Council Service.)",
     candidates: []
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Ballot Measure · Statewide",
-    office: "Constitutional Amendment 3 — Boards of regents",
-    note: "Referred by the Legislature (HJR 1, 2026). Would establish nominating committees to give the governor lists for regent appointments at the state's ten educational institutions, name student regents from lists provided by elected student governing bodies, and bar appointees who changed party registration within the previous 12 months. Needs a simple majority. SUPPORTERS say university governance requires specialized expertise and the change reduces political influence. OPPONENTS say it alters executive and Senate checks and balances and dilutes the accountability of officials who answer to voters, shifting it to an unelected committee. (Arguments as published by the Legislative Council Service.)",
+    office: "Constitutional Amendment 3 — Boards of regents (APPROVED)",
+    note: "✅ RESULT (CERTIFIED NOV 24): APPROVED, 445,181 Yes (69.96%) to 191,159 No (30.04%) (New Mexico State Canvassing Board certified the results Nov 24, 2026, per the Secretary of State's release that day; certified totals from Ballotpedia, New Mexico 2026 ballot measures). Pre-election background: Referred by the Legislature (HJR 1, 2026). Would establish nominating committees to give the governor lists for regent appointments at the state's ten educational institutions, name student regents from lists provided by elected student governing bodies, and bar appointees who changed party registration within the previous 12 months. Needs a simple majority. SUPPORTERS say university governance requires specialized expertise and the change reduces political influence. OPPONENTS say it alters executive and Senate checks and balances and dilutes the accountability of officials who answer to voters, shifting it to an unelected committee. (Arguments as published by the Legislative Council Service.)",
     candidates: []
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Ballot Measure · Statewide",
-    office: "Constitutional Amendment 4 — Legislative pay",
-    note: "Referred by the Legislature (HJR 5, 2026). Would allow legislator compensation capped at New Mexico's median household income — about $68,000 in 2026 — rising and falling with it, effective with the 59th Legislature in 2029. ⚠ New Mexico is currently the ONLY state that pays its legislators no salary at all. Needs a simple majority. SUPPORTERS say it opens legislative service to people who cannot afford unpaid work. OPPONENTS say incumbents would gain an advantage over challengers who must forgo income, that the pay would be high relative to comparable part-time legislatures, and that key terms — \"legislative service,\" benefits, income source — are left undefined. (Arguments as published by the Legislative Council Service.)",
+    office: "Constitutional Amendment 4 — Legislative pay (APPROVED)",
+    note: "✅ RESULT (CERTIFIED NOV 24): APPROVED, 418,613 Yes (63.46%) to 241,025 No (36.54%) (New Mexico State Canvassing Board certified the results Nov 24, 2026, per the Secretary of State's release that day; certified totals from Ballotpedia, New Mexico 2026 ballot measures). Legislators will get a salary equal to the state's median household income; New Mexico had been the only state that paid legislators no salary (Ballotpedia). Pre-election background: Referred by the Legislature (HJR 5, 2026). Would allow legislator compensation capped at New Mexico's median household income — about $68,000 in 2026 — rising and falling with it, effective with the 59th Legislature in 2029. ⚠ New Mexico is currently the ONLY state that pays its legislators no salary at all. Needs a simple majority. SUPPORTERS say it opens legislative service to people who cannot afford unpaid work. OPPONENTS say incumbents would gain an advantage over challengers who must forgo income, that the pay would be high relative to comparable part-time legislatures, and that key terms — \"legislative service,\" benefits, income source — are left undefined. (Arguments as published by the Legislative Council Service.)",
     candidates: []
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Ballot Measure · Statewide",
-    office: "General Obligation Bond Questions (three separate questions)",
-    note: "Three general-obligation bond questions from the 2026 Capital Projects General Obligation Bond Act (HB 248), which passed the House 65–0 and the Senate 38–0 and was signed March 10, 2026. Each question is SEVERABLE — the failure of one does not affect the others. ✅ CERTIFIED BALLOT TEXT (NM SoS statewide CA/GOB publication, posted Sept 2026): Bond Question 1 — senior citizen facility improvement/construction/equipment, not to exceed $21,582,213; Bond Question 2 — academic, public school, public and tribal library resource acquisitions, not to exceed $19,324,188; Bond Question 3 — higher education, special schools and tribal schools capital improvements/acquisitions, not to exceed $352,225,379. (Earlier $30M/$20M/$230M figures in some coverage match the bill as introduced, not the enacted/certified text.)",
+    office: "General Obligation Bond Questions (three separate questions, all APPROVED)",
+    note: "✅ RESULT (CERTIFIED NOV 24): All three APPROVED: Bond Question 1 (senior citizen facilities) 453,977 Yes (69.63%) to 197,995 No; Bond Question 2 (libraries and school resources) 427,725 Yes (65.99%) to 220,428 No; Bond Question 3 (higher education, special and tribal schools) 416,129 Yes (64.30%) to 231,063 No (New Mexico State Canvassing Board certified the results Nov 24, 2026, per the Secretary of State's release that day; certified totals from Ballotpedia, New Mexico 2026 ballot measures). Pre-election background: Three general-obligation bond questions from the 2026 Capital Projects General Obligation Bond Act (HB 248), which passed the House 65–0 and the Senate 38–0 and was signed March 10, 2026. Each question is SEVERABLE — the failure of one does not affect the others. ✅ CERTIFIED BALLOT TEXT (NM SoS statewide CA/GOB publication, posted Sept 2026): Bond Question 1 — senior citizen facility improvement/construction/equipment, not to exceed $21,582,213; Bond Question 2 — academic, public school, public and tribal library resource acquisitions, not to exceed $19,324,188; Bond Question 3 — higher education, special schools and tribal schools capital improvements/acquisitions, not to exceed $352,225,379. (Earlier $30M/$20M/$230M figures in some coverage match the bill as introduced, not the enacted/certified text.)",
     candidates: []
   },
 
@@ -1510,7 +1510,7 @@ const HOUSE_RACES = {
   }
 };
 
-const SITE_META = { name: "New Mexico Elections Hub", lastUpdated: "November 10, 2026 (Wave 114)" };
+const SITE_META = { name: "New Mexico Elections Hub", lastUpdated: "December 16, 2026 (Wave 131)" };
 
 // ----- County-level LOCAL races (the down-ballot depth project) -----
 // Sources: (none yet — New Mexico county-level down-ballot research is the next phase.
