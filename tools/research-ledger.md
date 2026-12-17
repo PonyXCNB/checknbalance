@@ -1833,3 +1833,26 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 363 -> 335. Stale upcoming 45 -> 25.
 
 2026-12-16 | 6 pages | Wave 131 | Free web (0 Grok). Auto-publish after green tests.
+## 2026-12-17 - Wave 132 (Thursday daily, results week 7)
+
+### Research (free web; Grok 0)
+- **KY:** SBE 2026 General Results - Official Certification PDF (elect.ky.gov).
+- **AR:** Governor's proclamations of certified ballot-measure and congressional results (governor.arkansas.gov, sealed Nov 24, posted Nov 30).
+- **CO:** SoS certification release Nov 27 + State Abstract of Votes Cast PDF (scanned, read visually); Ballotpedia on the A87 55% exemption (search excerpt).
+- **VA:** Department of Elections official results site (enr.elections.virginia.gov).
+- **MD:** SBE official results pages + Board of State Canvassers release Dec 3.
+- **MA:** Secretary of the Commonwealth electionstats (candidates + Q1-Q9).
+- **MT:** SoS 2026 Statewide General Election Canvass PDF.
+- **MS:** SoS Official Recapitulation PDF.
+- **IN:** Ballotpedia PQ1/PQ2 (certified); Indiana Judicial Branch release Nov 16 (retention).
+- **ID:** results.voteidaho.gov (still marked unofficial).
+- **LA:** SoS feed 20261212 still ResultsOfficial 0.
+- **Aggregators seen, NOT used:** election.org, exa.ai, spectrumvote, NPR, callthemap, uselectionatlas, multistate.us, washingtonstand (VA certification date lead only).
+- **Dead ends:** alabamavotes.gov / mielections.us no connection; azsos.gov 403; AL 2026 Final Canvass not posted; arkansas.tally-enr.com SPA (no API found); vrsws.sos.ky.gov 403; indianavoters.in.gov ENRHistorical JS-only.
+
+### Edits
+- 11 pages: ar, co, id, in, ky, la, ma, md, ms, mt, va ("December 17, 2026 (Wave 132)").
+- 62 cards relabeled official/certified (KY 7, AR 5, CO 12, VA 12, MD 11, MA 15) + 25 stale Nov 3 cards carded + CO-4 certified totals + LA runoff totals refreshed.
+- Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 335 -> 275. Stale upcoming 25 -> 0.
+
+2026-12-17 | 11 pages | Wave 132 | Free web (0 Grok). Auto-publish after green tests.

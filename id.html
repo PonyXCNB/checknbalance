@@ -714,7 +714,7 @@
       <strong>ID Elections Hub</strong> · A civic side-project, not affiliated with any government agency.
     </div>
     <div class="footer-meta" id="sources">
-      Last updated: <span id="last-updated">November 10, 2026 (Wave 114)</span><br>
+      Last updated: <span id="last-updated">December 17, 2026 (Wave 132)</span><br>
       Sources: Idaho Secretary of State — the CERTIFIED 2026 primary canvass report (archive.voteidaho.gov), the official results API, the candidate-filing system at run.voteidaho.gov, the historical canvass database at canvass.sos.idaho.gov, and the initiatives-and-amendments list — plus the Idaho Commission for Reapportionment&#39;s enacted Plan C03 and its Final Report appendices, U.S. Census Bureau congressional-district relationship files and 2020 PL 94-171 data, FEC filings read directly from docquery.fec.gov, Cook Political Report, Sabato&#39;s Crystal Ball and Inside Elections, the Clerk of the U.S. House roll-call records, and reporting from the Idaho Capital Sun, Idaho Ed News, Boise State Public Radio, the Spokesman-Review, East Idaho News, BoiseDev, the Coeur d&#39;Alene Press, the Sandpoint Reader, KPVI, KMVT, Gem State Chronicle and ProPublica.</div>
   </div>
 </footer>
@@ -1270,10 +1270,10 @@ const STATEWIDE = [
   },
   {
     date: "Nov 3, 2026",
-    type: "upcoming",
+    type: "past",
     scope: "Ballot Measure · Statewide",
-    office: "Ballot Measures — Idaho",
-    note: "⚠ FOUR statewide items, and they are NOT all the same kind of thing. One is a citizen initiative, two are legislature-referred constitutional amendments, and one is a NON-BINDING advisory question that designates nothing by itself. ⚠ Official ballot numbering is not confirmed beyond the reported \"Proposition 1,\" and the pro/con voter-pamphlet arguments were open for submission through July 31, 2026 and are not yet published — re-check voteidaho.gov before relying on the wording. FAILED to qualify, and NOT on the ballot: the Idaho Medical Cannabis Act (58,024 valid signatures of 70,725 needed) and Decriminalize Cannabis Now. Withdrawn or replaced: the Repeal Grocery Tax Initiative and the Tax-Free Food Initiative.",
+    office: "Ballot Measures — Idaho (HJR 6 APPROVED; Prop 1 and HJR 4 REJECTED)",
+    note: "✅ RESULT (UNOFFICIAL): One APPROVED, two REJECTED. Proposition 1, the Reproductive Freedom and Privacy Act, REJECTED 406,097 No (55.91%) to 320,210 Yes; HJR 4 (Legislature-only authority over marijuana and narcotics) REJECTED 472,957 No (66.26%) to 240,832 Yes; HJR 6 (English as the official language) APPROVED 449,061 Yes (63.13%) to 262,276 No. Advisory question HB 932 (official state gun, non-binding): Winchester Model 1873 led with 165,147 votes (31.13%), ahead of the Winchester Model 1894 at 134,244 (25.31%) (Idaho Secretary of State results site, results.voteidaho.gov, all 44 counties reporting, last updated Dec 3, 2026; the page is still headed UNOFFICIAL RESULTS). Results stay unofficial until the state certifies them. Pre-election background: ⚠ FOUR statewide items, and they are NOT all the same kind of thing. One is a citizen initiative, two are legislature-referred constitutional amendments, and one is a NON-BINDING advisory question that designates nothing by itself. ⚠ Official ballot numbering is not confirmed beyond the reported \"Proposition 1,\" and the pro/con voter-pamphlet arguments were open for submission through July 31, 2026 and are not yet published — re-check voteidaho.gov before relying on the wording. FAILED to qualify, and NOT on the ballot: the Idaho Medical Cannabis Act (58,024 valid signatures of 70,725 needed) and Decriminalize Cannabis Now. Withdrawn or replaced: the Repeal Grocery Tax Initiative and the Tax-Free Food Initiative.",
     candidates: [
       { name: "Reproductive Freedom and Privacy Act (citizen initiative)", party: "I", winner: false,
         positions: [
@@ -1316,7 +1316,7 @@ const STATEWIDE = [
           "Official argument: the people are as capable of careful drug-policy decisions as legislators, and the Legislature could still amend or repeal a poorly considered initiative (same)",
           "No named yes-or-no campaign committee located — these are the official ballot arguments"
         ] },
-      { name: "HJR 6 — English as the official state language (constitutional amendment)", party: "I", winner: false,
+      { name: "HJR 6 — English as the official state language (constitutional amendment)", party: "I", winner: true,
         positions: [
           "Elevates English from statutory to constitutional status as Idaho's official language",
           "Passed the 2025 session — House 59–8–3, Senate 30–5–0 — and was delivered to the Secretary of State on Mar 26, 2025",
@@ -1750,7 +1750,7 @@ const HOUSE_RACES = {
   }
 };
 
-const SITE_META = { name: "Idaho Elections Hub", lastUpdated: "November 10, 2026 (Wave 114)" };
+const SITE_META = { name: "Idaho Elections Hub", lastUpdated: "December 17, 2026 (Wave 132)" };
 
 // ----- County-level LOCAL races (the down-ballot depth project) -----
 // Sources: (none yet — Idaho county-level down-ballot research has not started.)
