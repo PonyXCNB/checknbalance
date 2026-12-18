@@ -1856,3 +1856,19 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 335 -> 275. Stale upcoming 25 -> 0.
 
 2026-12-17 | 11 pages | Wave 132 | Free web (0 Grok). Auto-publish after green tests.
+
+## 2026-12-18 - Wave 133 (Friday daily, results week 7)
+
+### Research (free web; Grok 0)
+- **OK:** Oklahoma State Election Board Official Results (results.okelections.us/OKER/?elecDate=20261103, 1,984/1,984 precincts, linked from oklahoma.gov/elections/.../november-general-election.html).
+- **NJ:** NJ Division of Elections Official List PDFs dated Dec 2, 2026 (2026-official-general-results-us-senate.pdf, 2026-official-general-results-us-house.pdf).
+- **OR:** Oregon Secretary of State Official Abstract of Votes PDF (2026-November-General-Election-Official-Results.pdf).
+- **RI:** Rhode Island Board of Elections official export CSV (Gen26_EXPORT.CSV, ZZZ statewide row cross-checked against 1,374 precinct rows).
+- **Dead ends / waiting:** LA Dec 12 runoff promulgation scheduled Dec 28 (La. R.S. 18:575); IA 1. Canvass Summary.pdf bot-challenged curl / 100 KB truncated WebFetch; WI/TN/NM 403; SC enr-scvotes.org & ND resultsnd.sos.nd.gov JS SPAs; DE GE2026.html still headed Unofficial Results.
+
+### Edits
+- 4 pages: nj, ok, or, ri ("December 18, 2026 (Wave 133)").
+- 46 cards relabeled official (OK 17, NJ 13, OR 8, RI 8).
+- Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 275 -> 229. Stale upcoming 0 -> 0.
+
+2026-12-18 | 4 pages | Wave 133 | Free web (0 Grok). Auto-publish after green tests.
