@@ -1872,3 +1872,20 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 275 -> 229. Stale upcoming 0 -> 0.
 
 2026-12-18 | 4 pages | Wave 133 | Free web (0 Grok). Auto-publish after green tests.
+
+## Wave 134 — 2026-12-21 (Monday daily refresh)
+
+### Sources verified (0 Grok; free web / official state SoS & BOE only)
+- **AL:** Alabama Secretary of State 67-county precinct results (2026GeneralElectionPrecinctResults.zip, sos.alabama.gov) cross-checked to the single vote against signed Nov 23, 2026 State Canvassing Board certification (2026StateCertificationofGeneralElectionResults-Canvassing.pdf).
+- **SC:** South Carolina Election Commission Clarity certified results (enr-scvotes.org/SC/127300/386661, certified Nov 10-11, 2026) and SC-2 certified recount (enr-scvotes.org/SC/127592/386752, Nov 12, 2026).
+- **MN:** Minnesota Secretary of State certified results files (electionresultsfiles.sos.mn.gov/20261103/: ussenate.txt, governor.txt, attorneygen.txt, secofstate.txt, auditor.txt, ushouse.txt; 4,105/4,105 precincts; State Canvassing Board certified Nov 19, 2026, Doc #160996).
+- **MS:** Mississippi Secretary of State Official Statewide Recapitulation Report PDF (Statewide Recapitulation Report2026.pdf, all 82 counties).
+- **WV:** West Virginia Secretary of State Clarity certified results (results.enr.clarityelections.com/WV/127496/387804, 55/55 counties Declared Results Dec 14, 2026).
+- **Dead ends / waiting:** DE GE2026.html still headed Unofficial Results; PA electionreturns.pa.gov & NV silverstateelection.nv.gov Incapsula-gated; MI mi.gov/electionresults & AZ azsos.gov 403 on raw HTTP; NH sos.nh.gov 403 on WebFetch; CT 2026 Statement of Vote PDF not yet posted; ID canvass.sos.idaho.gov no 2026 data yet; LA Dec 12 runoff promulgation Dec 28.
+
+### Edits
+- 5 pages: al, mn, ms, sc, wv ("December 21, 2026 (Wave 134)").
+- 55 cards relabeled official (AL 19, SC 15, MN 12, MS 5, WV 4).
+- Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 229 -> 174. Stale upcoming 0 -> 0.
+
+2026-12-21 | 5 pages | Wave 134 | Free web (0 Grok). Auto-publish after green tests.
