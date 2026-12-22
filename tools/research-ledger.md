@@ -1889,3 +1889,21 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0** on built pages; state.html 39 -> 39. "RESULT (UNOFFICIAL" 229 -> 174. Stale upcoming 0 -> 0.
 
 2026-12-21 | 5 pages | Wave 134 | Free web (0 Grok). Auto-publish after green tests.
+
+## Wave 135 — 2026-12-22 (Tuesday daily refresh)
+
+### Sources verified (0 Grok; free web / official state SoS & elections offices only)
+- **IA:** SoS 2026 General Election Canvass Summary PDF (sos.iowa.gov/sites/default/files/2026-12/..., via Internet Archive copy 2026-12-20; direct curl 403) + Winner List PDF.
+- **TN:** SoS November 3, 2026 Results by Office PDF (dated Dec 1, 2026) + SoS Proposed Constitutional Amendments page (amendment numbering).
+- **ND:** SoS official results JSON (resultsnd.sos.nd.gov/results/north-dakota/348/FullDataFile.json, IsOfficial true).
+- **NM:** SoS Official Results CSV exports (electionresults.sos.nm.gov/resultsCSV.aspx, FED + SW).
+- **WI:** WEC Ward by Ward Report xlsx files (Office Totals), canvass certified Nov 30, 2026.
+- **Dead ends / waiting:** LA runoff ResultsOfficial 0 (promulgation Dec 28); DE still Unofficial; CT Statement of Vote early 2027; TN Governor certified by General Assembly in January 2027.
+
+### Edits
+- 5 pages: ia, nd, nm, tn, wi ("December 22, 2026 (Wave 135)").
+- 50 cards relabeled official (WI 13, ND 11, NM 10, IA 3, TN 13).
+- Verify **0 -> 0**. "RESULT (UNOFFICIAL" 174 -> 124. Stale upcoming 0 -> 0.
+
+2026-12-22 | 5 pages | Wave 135 | Free web (0 Grok). Auto-publish after green tests.
+
