@@ -1907,3 +1907,19 @@ Ryan batch before push of `580d374`. Local only.
 
 2026-12-22 | 5 pages | Wave 135 | Free web (0 Grok). Auto-publish after green tests.
 
+
+## Wave 136 — 2026-12-23 (Wednesday daily refresh)
+
+### Sources verified (0 Grok; free web / official state SoS & elections offices only)
+- **MI:** SoS results site "STATE GENERAL, OFFICIAL" updated Nov 23, 2026 (mvic.sos.state.mi.us, via WebFetch; curl 403) + SoS Board of State Canvassers certification release Nov 23, 2026.
+- **PA:** Department of State election returns API, election 117 "2026 General Election,Official" (Governor summary + U.S. House GetOfficeDetails) + pa.gov certification release Dec 8, 2026.
+- **NV:** SoS 2026 Official General Election Returns, Supreme Court canvass Nov 24, 2026 (nvsos.gov published document 22548, via WebFetch).
+- **IN:** Election Division ENR JSON (enr.indianavoters.in.gov/site/data/), page states results are final; retention summed from 92 county JurR files.
+- **Dead ends / waiting:** ID certified Nov 24 but results still flagged unofficial and no canvass PDF; AZ results still labeled unofficial; AR no constitutional-officer proclamation found; DE still Unofficial; CT Statement of Vote early 2027; NH 403; LA runoff ResultsOfficial 0 (promulgation Dec 28); TN Governor January 2027. Internet Archive offline (503) today.
+
+### Edits
+- 4 pages: in, mi, nv, pa ("December 23, 2026 (Wave 136)").
+- 65 cards relabeled official (MI 24, PA 18, IN 13, NV 10).
+- Verify **0 -> 0**. "RESULT (UNOFFICIAL" 124 -> 59. Stale upcoming 0 -> 0.
+
+2026-12-23 | 4 pages | Wave 136 | Free web (0 Grok). Auto-publish after green tests.
