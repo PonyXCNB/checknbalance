@@ -1923,3 +1923,17 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0**. "RESULT (UNOFFICIAL" 124 -> 59. Stale upcoming 0 -> 0.
 
 2026-12-23 | 4 pages | Wave 136 | Free web (0 Grok). Auto-publish after green tests.
+
+## Wave 137 — 2026-12-28 (Monday reconnect catch-up)
+
+### Sources verified (0 Grok; free web / official state sources only)
+- **LA:** SoS ElectionDates feed, election 345 (Dec 12, 2026) ResultsOfficial 1; runoff races/votes blobs 20261212 (WriteTime 2026-12-28T08:36:40). LA-5 Firment 83,500 / Moore 60,719. LA-6 Miguez 80,176 / Banks 62,126.
+- **DE:** DOE statewide results JSON Election_StatewideResults_ID_GE2026.json, Results Type OFFICIAL RESULTS on all 124 rows, report time Nov 10, 2026 1:49 p.m. ET. Static GE2026.html still prints Unofficial Results until JavaScript replaces the heading from that JSON.
+- **Dead ends / waiting:** ID isOfficialResults false; AZ signed canvass listed but PDF not retrieved (Cloudflare); AR no constitutional-officer proclamation found; CT 2026 Statement of Vote not posted (list ends 2024); NH sos.nh.gov 403; TN Governor January 2027. RI and NM remain official; no later correction found.
+
+### Edits
+- 2 pages: de, la ("December 28, 2026 (Wave 137)").
+- 7 cards relabeled official (DE 5, LA 2). LA-6 totals corrected to the promulgated feed.
+- Verify **0 -> 0**. "RESULT (UNOFFICIAL" 59 -> 52. Stale upcoming 0 -> 0.
+
+2026-12-28 | 2 pages | Wave 137 | Free web (0 Grok). Auto-publish after green tests.
