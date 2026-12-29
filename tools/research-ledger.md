@@ -1937,3 +1937,18 @@ Ryan batch before push of `580d374`. Local only.
 - Verify **0 -> 0**. "RESULT (UNOFFICIAL" 59 -> 52. Stale upcoming 0 -> 0.
 
 2026-12-28 | 2 pages | Wave 137 | Free web (0 Grok). Auto-publish after green tests.
+
+## Wave 138 — 2026-12-29 (Tuesday daily)
+
+### Sources verified (0 Grok; free web / official state sources only)
+- **MO:** SoS ActualResults-November32026.pdf via web.archive.org/web/20261214195440. All 115 county-equivalents match banked mo-cd120.json; currency test closed. Built mo.html.
+- **AZ:** Signed 2026-GE-Canvass-Signed.pdf, Nov 23, 2026, via web.archive.org/web/20261125200659.
+- **NH:** SoS 2026-ge governor-summary, us-senator-summary and congressional-district-1/2 workbooks via Internet Archive.
+- **Dead ends / waiting:** CT Statement of Vote expected early 2027; ID certification declared but results API flag remained unofficial and no canvass totals found; AR no new constitutional-officer proclamation; TN Governor January 2027. Direct downloads from AZ, MO and NH election sites returned 403.
+
+### Edits
+- 3 state pages: mo (new), az, nh ("December 29, 2026 (Wave 138)").
+- 22 cards relabeled official (AZ 18, NH 4). New Missouri cards are official.
+- Verify **0 -> 0**. "RESULT (UNOFFICIAL" 52 -> 30.
+
+2026-12-29 | 3 pages | Wave 138 | Free web (0 Grok). Auto-publish after green tests.

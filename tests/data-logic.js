@@ -138,6 +138,9 @@ const STATE_PAGES = [
   // including CD-7, CD-18 and CD-38, which are the plurality of no county (lesson #12).
   // 8 upcoming statewide races + 9 House races = 17. No past cards on this page.
   { page: "tx.html", countyCount: 254, sampleFips: "48201", sampleName: "Harris", expectedRaces: 17 },
+  // Missouri: 2022 map, verified against the Secretary of State official Nov 3, 2026 results in all 115 counties/cities.
+  // Jackson is split among MO-4, MO-5 and MO-6.
+  { page: "mo.html", countyCount: 115, sampleFips: "29095", sampleName: "Jackson", expectedRaces: 6 },
 ];
 
 for (const cfg of STATE_PAGES) {

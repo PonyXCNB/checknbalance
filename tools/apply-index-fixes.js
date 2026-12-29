@@ -57,8 +57,9 @@ const subRe = (label, re, to, already) => {
 subRe("head links", /<meta name="theme-color" content="#FBF9F4">\n(?!<link rel="canonical")/,
     `<meta name="theme-color" content="#FBF9F4">\n<link rel="canonical" href="https://checknbalance.org/">\n<link rel="preconnect" href="https://cdn.jsdelivr.net">\n`,
     /<link rel="canonical" href="https:\/\/checknbalance\.org\/">/);
-const HONEST_DESC = `<meta name="description" content="48 states fully built, DC marquee races, CA/MO starter pages. Nonpartisan county-by-county guides to the November 3, 2026 ballot, working toward all fifty." />`;
+const HONEST_DESC = `<meta name="description" content="49 states fully built, DC marquee races, CA starter page. Nonpartisan county-by-county guides to the November 3, 2026 ballot, working toward all fifty." />`;
 subAny("meta description", [
+  `<meta name="description" content="48 states fully built, DC marquee races, CA/MO starter pages. Nonpartisan county-by-county guides to the November 3, 2026 ballot, working toward all fifty." />`,
   `<meta name="description" content="An interactive 50-state atlas of election coverage." />`,
   `<meta name="description" content="A nonpartisan, county-by-county guide to who is on your November 3, 2026 ballot — every state, every race, with sourced positions and the arguments for and against each candidate." />`,
   `<meta name="description" content="47 states fully built, DC marquee races, CA/MO/TX starter pages. Nonpartisan county-by-county guides to the November 3, 2026 ballot, working toward all fifty." />`,
@@ -116,8 +117,10 @@ sub("hero lede", `    Click any state to meet their election candidates, county 
 // The interim (Sept 3, 2026) legend, from the hours when DC was a starter, becomes the final one.
 // Runs BEFORE the main legend replacement so a page in that state converges.
 const LEGEND_FINAL = `    <span class="legend-swatch"><i style="background:#D9BE85;border-color:#B8893C"></i> Marquee races built <span class="legend-count">(DC)</span></span>
-    <span class="legend-swatch"><i style="background:#F1E9D2;border-color:#E5DDC9"></i> Starter framework <span class="legend-count">(CA, MO)</span></span>`;
+    <span class="legend-swatch"><i style="background:#F1E9D2;border-color:#E5DDC9"></i> Starter framework <span class="legend-count">(CA)</span></span>`;
 subAny("legend interim → final", [
+    `    <span class="legend-swatch"><i style="background:#D9BE85;border-color:#B8893C"></i> Marquee races built <span class="legend-count">(DC)</span></span>
+    <span class="legend-swatch"><i style="background:#F1E9D2;border-color:#E5DDC9"></i> Starter framework <span class="legend-count">(CA, MO)</span></span>`,
   `    <span class="legend-swatch"><i style="background:#F1E9D2;border-color:#E5DDC9"></i> Starter framework <span class="legend-count">(AK, CA, MO, TX, DC)</span></span>`,
   `    <span class="legend-swatch"><i style="background:#D9BE85;border-color:#B8893C"></i> Marquee races built <span class="legend-count">(DC)</span></span>
     <span class="legend-swatch"><i style="background:#F1E9D2;border-color:#E5DDC9"></i> Starter framework <span class="legend-count">(CA, MO, TX)</span></span>`,
@@ -213,7 +216,7 @@ subAny("footer links", [
   `    <div class="footer-meta">Last updated: September 2026</div>`,
   `    <div class="footer-meta">Last updated: September 2026 · <a href="#contribute">Report a correction</a> · Every candidate claim is meant to trace to a real source; anything unconfirmed is marked [Verify].</div>`,
   `    <div class="footer-meta">Last updated: October 2026</div>`,
-], `    <div class="footer-meta">Last updated: October 2026 · <a href="#contribute">Report a correction</a> · Every candidate claim is meant to trace to a real source; anything unconfirmed is marked [Verify].</div>`);
+], `    <div class="footer-meta">Last updated: December 2026 · <a href="#contribute">Report a correction</a> · Every candidate claim is meant to trace to a real source; anything unconfirmed is marked [Verify].</div>`);
 
 // ───────────── JS ─────────────
 subAny("pinned CDN", [
@@ -235,7 +238,7 @@ d3.json(TOPO_URL).then((us) => {
   // their labels became transform(NaN,NaN) — ten console errors a load. Keep the 51 we name.
   const states = topojson.feature(us, us.objects.states).features.filter(d => ST[String(d.id).padStart(2, "0")])`);
 const OLD_OG = `<meta property="og:description" content="A nonpartisan, county-by-county guide to every race in every state, with sourced positions and the arguments for and against each candidate.">`;
-const NEW_OG = `<meta property="og:description" content="48 states fully built, DC marquee races, CA/MO starter pages. Nonpartisan county-by-county guides to the November 3, 2026 ballot, working toward all fifty.">`;
+const NEW_OG = `<meta property="og:description" content="49 states fully built, DC marquee races, CA starter page. Nonpartisan county-by-county guides to the November 3, 2026 ballot, working toward all fifty.">`;
 if (s.includes(OLD_OG)) s = s.split(OLD_OG).join(NEW_OG);
 sub("social meta", `<link rel="canonical" href="https://checknbalance.org/">`,
     `<link rel="canonical" href="https://checknbalance.org/">
@@ -319,13 +322,13 @@ subRe("form console runbook", /          console\.error\(\n            "\[contri
 // wording returns early because `to` is present.
 sub("wave 93 built count",
   "47 states fully built, DC marquee races, CA/MO/TX starter pages.",
-  "48 states fully built, DC marquee races, CA/MO starter pages.");
+  "49 states fully built, DC marquee races, CA starter page.");
 sub("wave 93 legend built",
   `Fully built <span class="legend-count">(47 states)</span>`,
-  `Fully built <span class="legend-count">(48 states)</span>`);
+  `Fully built <span class="legend-count">(49 states)</span>`);
 sub("wave 93 legend starter",
   `Starter framework <span class="legend-count">(CA, MO, TX)</span>`,
-  `Starter framework <span class="legend-count">(CA, MO)</span>`);
+  `Starter framework <span class="legend-count">(CA)</span>`);
 
 if (missing.length) { console.error("✗ Anchors missing — index.html NOT written:\n  " + missing.join("\n  ")); process.exit(1); }
 const out = s.replace(/\n/g, eol);

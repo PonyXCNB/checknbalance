@@ -24,11 +24,11 @@
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://plausible.io; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self'; connect-src 'self' https://cdn.jsdelivr.net https://ipapi.co https://plausible.io; form-action 'self'; base-uri 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'"
 
-# California, Missouri, and the District of Columbia do not have their own
-# pages yet. Texas does (tx.html, Wave 93). /ca.html (and the bare /ca path)
+# California and the District of Columbia do not have their own
+# pages yet. Texas (tx.html, Wave 93) and Missouri (mo.html, Wave 138) do. /ca.html (and the bare /ca path)
 # were 404s. Send those addresses to the starter or marquee page that already
 # works:
-#   CA, MO → starter framework
+#   CA     → starter framework
 #   DC     → marquee races
 #   TX     → tx.html (the four file-shadowing rules are removed; /tx/ /texas
 #            still land on the generic page)
@@ -68,26 +68,6 @@
 [[redirects]]
   from = "/CA.html"
   to = "/state.html?state=CA"
-  status = 302
-
-[[redirects]]
-  from = "/mo"
-  to = "/state.html?state=MO"
-  status = 302
-
-[[redirects]]
-  from = "/mo.html"
-  to = "/state.html?state=MO"
-  status = 302
-
-[[redirects]]
-  from = "/MO"
-  to = "/state.html?state=MO"
-  status = 302
-
-[[redirects]]
-  from = "/MO.html"
-  to = "/state.html?state=MO"
   status = 302
 
 [[redirects]]

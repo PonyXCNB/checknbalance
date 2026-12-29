@@ -1,0 +1,27 @@
+{
+  "abbr": "MO",
+  "name": "Missouri",
+  "donor": "ks.html",
+  "donorAbbr": "KS",
+  "donorName": "Kansas",
+  "donorCountyCount": 105,
+  "donorHouseSeats": 4,
+  "donorStatewideCount": 8,
+  "donorFips": "20",
+  "donorLastUpdated": "December 3, 2026 (Wave 124)",
+  "out": "mo.html",
+  "countyCount": 115,
+  "houseSeats": 8,
+  "statewideCount": 3,
+  "fips": "29",
+  "lastUpdated": "December 29, 2026 (Wave 138)",
+  "capital": {
+    "name": "Jefferson City",
+    "lng": -92.173,
+    "lat": 38.579
+  },
+  "sources": "Missouri Secretary of State (official Nov 3, 2026 results), Wikipedia, Missouri Independent, KCUR, KOMU, STLPR, Springfield News-Leader, The Leader, Missouri Judicial Evaluations.",
+  "countiesFile": "tools/banked/mo-build/wave138/counties.js",
+  "statewideFile": "tools/banked/mo-build/wave138/statewide.js",
+  "houseFile": "tools/banked/mo-build/wave138/house.js"
+}
